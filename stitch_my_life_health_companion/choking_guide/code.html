@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>First Aid Guide - Choking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#005224",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#131b2e",
+                        "primary": "#006d32",
+                        "surface-tint": "#006d32",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#fefcff",
+                        "on-primary-container": "#005324",
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-variant": "#d3e4fe",
+                        "secondary": "#0059bb",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#3f475c",
+                        "secondary-fixed": "#d8e2ff",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "primary-fixed-dim": "#30e375",
+                        "tertiary-container": "#aeb5cf",
+                        "on-primary-fixed": "#00210b",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "on-surface": "#0b1c30",
+                        "outline": "#6c7b6c",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-background": "#0b1c30",
+                        "surface-bright": "#f8f9ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#30e375",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#3c4a3d",
+                        "on-secondary-fixed": "#001a41",
+                        "primary-fixed": "#64ff92",
+                        "surface-dim": "#cbdbf5",
+                        "tertiary": "#565e74",
+                        "outline-variant": "#bbcbb9",
+                        "secondary-container": "#0070ea",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "inverse-surface": "#213145",
+                        "surface": "#f8f9ff",
+                        "primary-container": "#00d166",
+                        "on-secondary-fixed-variant": "#004493",
+                        "surface-container-low": "#eff4ff",
+                        "surface-container": "#e5eeff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "lg": "48px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "h3": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+
+
+
+<!-- BOLT_OPTIMIZATION_START -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<!-- BOLT_OPTIMIZATION_END -->
+</head>
+<body class="bg-background text-on-background min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (Mapped directly from JSON style_* keys) -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 h-16 bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+<button class="flex items-center justify-center w-10 h-10 text-emerald-500 dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="text-lg font-bold text-emerald-600 dark:text-emerald-400 tracking-tight font-['Manrope'] antialiased">First Aid Guide</div>
+<button class="flex items-center justify-center w-10 h-10 text-emerald-500 dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">call</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[88px] pb-xl px-md max-w-container-max mx-auto flex flex-col gap-lg">
+<!-- Hero Section & Critical Action -->
+<section class="flex flex-col gap-md">
+<div class="flex items-start justify-between">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface">Choking</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-xs">Heimlich Maneuver</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-error text-[32px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+</div>
+<!-- Emergency Call Button -->
+<button class="w-full bg-error text-on-error font-body-lg text-body-lg rounded-xl py-sm px-md flex items-center justify-center gap-sm active:scale-95 transition-transform duration-150 shadow-[0px_4px_20px_rgba(186,26,26,0.15)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">emergency</span>
+                Call Emergency Services (911)
+            </button>
+</section>
+<!-- Video Tutorial Placeholder -->
+<section>
+<div class="relative w-full aspect-video rounded-xl overflow-hidden bg-surface-container shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 group cursor-pointer">
+<img alt="First aid training" class="w-full h-full object-cover opacity-90 mix-blend-multiply transition-transform duration-500 group-hover:scale-105" data-alt="A close-up, brightly lit professional video still showing a trained medical professional demonstrating the Heimlich maneuver on a medical mannequin. The scene is set in a modern, pristine clinical training room with white walls and soft natural light streaming from a window. The aesthetic is clean, medical, and instructional, emphasizing clarity and proper technique. The color palette features calming blues and bright whites to maintain a professional, corporate modern style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYAfW6Yzghbt3dbQAaeS7UjiDhKOfOsR5ONHOyOZ2u3gm7qbEWuRCFvuoQ89ywqZ4ft4ss_OQqgH1eS_eFGcq40j2MKYIdTcLIRhBL-b--iVogutigTFn6vogvNf6aJzittHAYZcFCHQ16l45bjLgZ31JdsaeG6qVNIXKslhsbzcPeucwslvXkCcnFbh4W8om_nhYbNAstyqZQd0PLCT-r1ykM0xG9yXKyaf9fDSXJkpZdw1g2r0gxp3-TAerV7owg0b3_FJKuKB8"/>
+<div class="absolute inset-0 flex items-center justify-center bg-on-surface/10 group-hover:bg-on-surface/20 transition-colors duration-300">
+<div class="w-16 h-16 bg-surface rounded-full flex items-center justify-center shadow-lg transform transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<span class="bg-surface/95 text-on-surface font-label-caps text-label-caps px-3 py-1.5 rounded-full shadow-sm">Video Tutorial</span>
+<span class="bg-surface/95 text-on-surface font-label-caps text-label-caps px-3 py-1.5 rounded-full shadow-sm">02:15</span>
+</div>
+</div>
+</section>
+<!-- Section: Adults & Children -->
+<section class="flex flex-col gap-md">
+<h2 class="font-h2 text-h2 text-on-surface border-l-4 border-primary pl-3">Adults &amp; Children over 1 year</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Image Card -->
+<div class="md:col-span-5 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low">
+<img loading="lazy" alt="Heimlich maneuver hand placement" class="w-full h-full object-cover mix-blend-multiply" data-alt="A detailed, high-resolution anatomical illustration demonstrating the precise hand placement for the Heimlich maneuver on an adult torso. The visual style is modern, clinical, and vector-like, set against a completely clean white background to eliminate distractions. The illustration uses distinct, contrasting colors like deep primary green to highlight the rescuer's hands and a soft neutral shade for the victim's body. The mood is highly educational, precise, and visually uncluttered." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcmgqTmtAjgJyCZwgP0Tha0NqjTzKToqBqKScEKYqcszhcp9AKZhhZPOJGQ6SXEexVFajDg-T-pQNIMwoki-tgqtT3-QzdznP9lqokK-FOIRIylKagoaNT1OBuB3WBpP3JVulJYrSTV-8iKKf0Ug0vXnFIvk3z1ddsooqKkK701H7il5G50_80GL7IbEbtoyBh6v6mNKP0qd9GkGj6cQCcPpyLyetb_BBQBHM2FPZBNKzLFpzno_iZzKCwxVeO4Px-da7IXgVyQj4"/>
+</div>
+<div class="bg-primary-container/20 rounded-lg p-sm flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Correct hand placement is critical: place the thumb side of your fist slightly above the navel.</p>
+</div>
+</div>
+<!-- Steps Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col justify-center">
+<ol class="flex flex-col gap-md">
+<li class="flex gap-md items-start">
+<span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-caps text-label-caps shadow-sm">1</span>
+<p class="font-body-lg text-body-lg text-on-surface pt-0.5">Stand behind the person and wrap your arms around their waist.</p>
+</li>
+<li class="flex gap-md items-start">
+<span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-caps text-label-caps shadow-sm">2</span>
+<p class="font-body-lg text-body-lg text-on-surface pt-0.5">Make a fist with one hand. Place the thumb side of your fist slightly above their navel and well below the breastbone.</p>
+</li>
+<li class="flex gap-md items-start">
+<span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-caps text-label-caps shadow-sm">3</span>
+<p class="font-body-lg text-body-lg text-on-surface pt-0.5">Grasp your fist with your other hand.</p>
+</li>
+<li class="flex gap-md items-start">
+<span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-caps text-label-caps shadow-sm">4</span>
+<p class="font-body-lg text-body-lg text-on-surface pt-0.5">Press hard into the abdomen with a quick, upward thrust — as if trying to lift the person up.</p>
+</li>
+</ol>
+</div>
+</div>
+</section>
+<!-- Section: Infants -->
+<section class="flex flex-col gap-md">
+<h2 class="font-h2 text-h2 text-on-surface border-l-4 border-secondary pl-3">Infants (Under 1 year)</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Image Card -->
+<div class="md:col-span-5 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low">
+<img loading="lazy" alt="Infant choking first aid" class="w-full h-full object-cover mix-blend-multiply grayscale-[20%]" data-alt="A clear, professional instructional photograph showing a caregiver safely holding a realistic infant training doll face-down along their forearm to perform back blows. The setting is a bright, calm living room environment with soft, diffused daytime lighting to convey a sense of home safety. The color scheme is light and soothing, utilizing soft pastel tones and expansive white space. The image prioritizes anatomical clarity, emphasizing the caregiver's supportive hand placement on the infant's jaw." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDab-MQ8rDhthyDcnt3268laxcj-V4FJB0-o1W1SVFJ87vcRykhaPcGe4gT3zszOHJlqpehfWJD_bCQSRxftDYtx5B7XKTozKpiy_-Y2zY9xfF-WhSgs-ImwqtRsdhsDEUnsgX-7dsekk0G14QnTu8_41LWlLudthaxme6CRJegqSC5dgRfJdRvOIwhg_nNvAb92-F3DQgdu0onIhocGkTUzWlHMtYACC5uUxsBEnSn4t0YKfZVADTSSuhM8RBKowRmz34Dx9csgI8"/>
+</div>
+<div class="bg-secondary-container/20 rounded-lg p-sm flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary mt-0.5">warning</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Never perform blind finger sweeps on an infant, as this can push the object further down.</p>
+</div>
+</div>
+<!-- Steps Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col justify-center gap-lg">
+<!-- Phase 1 -->
+<div>
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+<h3 class="font-h3 text-h3 text-on-surface">Phase 1: Back Blows</h3>
+</div>
+<ul class="flex flex-col gap-sm pl-8 list-disc text-on-surface-variant font-body-lg text-body-lg marker:text-secondary">
+<li>Hold infant face down on your forearm, resting on your thigh.</li>
+<li>Support the infant's head and jaw with your hand securely.</li>
+<li>Give up to 5 firm back blows between the shoulder blades with the heel of your other hand.</li>
+</ul>
+</div>
+<div class="h-px w-full bg-outline-variant/30"></div>
+<!-- Phase 2 -->
+<div>
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">touch_app</span>
+<h3 class="font-h3 text-h3 text-on-surface">Phase 2: Chest Thrusts</h3>
+</div>
+<ul class="flex flex-col gap-sm pl-8 list-disc text-on-surface-variant font-body-lg text-body-lg marker:text-secondary">
+<li>Turn the infant face up, still supporting the head and neck.</li>
+<li>Place 2 fingers in the middle of the chest, just below the nipple line.</li>
+<li>Give up to 5 quick, downward chest thrusts (compressing about 1.5 inches).</li>
+<li>Alternate 5 back blows and 5 chest thrusts until the object is cleared.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>
