@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Body Pain Explained - Medical Education Guide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#565e74",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001a41",
+                        "secondary-fixed": "#d8e2ff",
+                        "outline-variant": "#bbcbb9",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "secondary-container": "#0070ea",
+                        "on-secondary-fixed-variant": "#004493",
+                        "background": "#f8f9ff",
+                        "surface-container": "#e5eeff",
+                        "primary-fixed-dim": "#30e375",
+                        "on-tertiary-fixed": "#131b2e",
+                        "on-primary-fixed": "#00210b",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-tint": "#006d32",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "primary-container": "#00d166",
+                        "surface-variant": "#d3e4fe",
+                        "surface-container-low": "#eff4ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "primary": "#006d32",
+                        "on-surface-variant": "#3c4a3d",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#aeb5cf",
+                        "on-primary-fixed-variant": "#005224",
+                        "primary-fixed": "#64ff92",
+                        "outline": "#6c7b6c",
+                        "on-primary-container": "#005324",
+                        "inverse-primary": "#30e375",
+                        "on-secondary-container": "#fefcff",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "inverse-surface": "#213145",
+                        "on-background": "#0b1c30",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#dce9ff",
+                        "error": "#ba1a1a",
+                        "secondary": "#0059bb",
+                        "on-tertiary-container": "#3f475c",
+                        "on-surface": "#0b1c30",
+                        "surface": "#f8f9ff",
+                        "surface-bright": "#f8f9ff",
+                        "inverse-on-surface": "#eaf1ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "md": "24px",
+                        "container-max": "1200px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "h1": ["Manrope"],
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .card-shadow { box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+
+
+
+<!-- BOLT_OPTIMIZATION_START -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<!-- BOLT_OPTIMIZATION_END -->
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col md:flex-row">
+<!-- NavigationDrawer (Web) -->
+<nav class="hidden md:flex flex-col h-full py-6 bg-white dark:bg-slate-900 h-full w-80 rounded-r-2xl divide-y divide-slate-100 dark:divide-slate-800 shadow-2xl sticky top-0 shrink-0">
+<div class="px-6 pb-6">
+<h1 class="font-h2 text-h2 text-[#00D166] text-xl font-black">Materia Medica</h1>
+</div>
+<div class="flex-1 overflow-y-auto py-4">
+<ul class="space-y-1">
+<li>
+<a class="flex items-center px-6 py-3 bg-slate-50 dark:bg-slate-800 text-[#007BFF] dark:text-blue-400 font-bold border-l-4 border-[#007BFF] hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="person_play">person_play</span>
+<span class="font-body-md text-body-md font-['Manrope'] text-sm font-medium">Anatomy</span>
+</a>
+</li>
+<li>
+<a class="flex items-center px-6 py-3 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="coronavirus">coronavirus</span>
+<span class="font-body-md text-body-md font-['Manrope'] text-sm font-medium">Pathology</span>
+</a>
+</li>
+<li>
+<a class="flex items-center px-6 py-3 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="medication">medication</span>
+<span class="font-body-md text-body-md font-['Manrope'] text-sm font-medium">Pharmacology</span>
+</a>
+</li>
+<li>
+<a class="flex items-center px-6 py-3 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="verified_user">verified_user</span>
+<span class="font-body-md text-body-md font-['Manrope'] text-sm font-medium">Safety Protocols</span>
+</a>
+</li>
+<li>
+<a class="flex items-center px-6 py-3 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="list_alt">list_alt</span>
+<span class="font-body-md text-body-md font-['Manrope'] text-sm font-medium">Index</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-4 h-16 w-full bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40">
+<div class="flex items-center">
+<button class="p-2 mr-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 text-[#00D166] dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-h3 text-h3 text-lg font-bold text-slate-900 dark:text-slate-100">Medical Education Guide</h1>
+</div>
+<div class="md:hidden">
+<!-- Mobile menu placeholder if needed -->
+</div>
+</header>
+<main class="flex-1 overflow-y-auto p-4 md:p-md lg:p-lg space-y-lg max-w-container-max mx-auto w-full pb-24 md:pb-lg">
+<!-- Header Section -->
+<section class="space-y-sm">
+<div class="flex items-center space-x-2 text-primary font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-sm" data-icon="school">school</span>
+<span>EDUCATION MODULE</span>
+</div>
+<h2 class="font-h1 text-h1 text-on-background">Body Pain Explained</h2>
+<p class="font-body-lg text-body-lg text-tertiary max-w-3xl">Understanding the mechanisms behind acute and chronic pain is the first step in effective management. This guide breaks down common pain pathways.</p>
+</section>
+<!-- Video Guide Bento -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-md">
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl card-shadow overflow-hidden group relative cursor-pointer">
+<div class="aspect-video bg-surface-variant relative flex items-center justify-center">
+<img alt="Medical professional explaining body pain" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A brightly lit, modern medical consultation room setting. A doctor in a clean white coat is gesturing towards a glowing, semi-transparent anatomical model of the human spine on a screen. The color palette is clinical and soothing, utilizing soft whites, clinical blues, and subtle greens. The atmosphere is educational, reassuring, and technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWKxuWSTJNbJzu9myC0idMxX6ueB7ooJTdrPrL16jDE6zhso38Su-YZyFDIIRFc0yAHUFxJQ7gO2Qns8lwcx2v2NeZD3UUGgOcwuACiWf-LByY_W8NQiE7CiENR7A4oCzEVTX-rqjnIRqUiORYpgLY8_Rx0ZYRhbG429L69z_fGEBfY1mR7Xj27NV9ZAgm1878O-BKzZQDn6-5u6Jlvw-QyEUSqKJtw0H5xRTMWBxHza3RtXrq8mrH5rBH3za-H1cZ36hrbC0gSW8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent"></div>
+<button class="relative z-10 w-16 h-16 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow">play_arrow</span>
+</button>
+<div class="absolute bottom-4 left-4 right-4 text-on-primary">
+<h3 class="font-h3 text-h3 text-white">Managing Chronic vs. Acute Pain</h3>
+<p class="font-body-md text-body-md text-white/80">Dr. Sarah Jenkins • 12 Min Watch</p>
+</div>
+</div>
+</div>
+<div class="bg-secondary-fixed rounded-xl p-md flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-4 text-secondary">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-secondary-fixed">Key Takeaways</h3>
+<ul class="mt-4 space-y-3 font-body-md text-body-md text-on-secondary-fixed-variant">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                Acute pain is a protective signal.
+                            </li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                Chronic pain persists beyond healing.
+                            </li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                Neuropathic pain involves nerve damage.
+                            </li>
+</ul>
+</div>
+<button class="mt-6 w-full py-2 bg-secondary text-on-secondary rounded-lg font-body-md text-body-md font-semibold hover:bg-on-secondary-fixed-variant transition-colors">
+                        Download Summary PDF
+                    </button>
+</div>
+</section>
+<!-- Anatomy Grid -->
+<section class="space-y-md">
+<h3 class="font-h2 text-h2 text-on-background border-b border-outline-variant pb-2">Common Pain Origins</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Back Pain Card -->
+<div class="bg-surface-container-lowest rounded-xl card-shadow p-md flex flex-col">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-10 h-10 bg-error-container text-on-error-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-background">Back Pain</h4>
+</div>
+<p class="font-body-md text-body-md text-tertiary mb-4 flex-1">Often structural, involving muscles, discs, or nerves. Poor posture, lifting injuries, and degenerative conditions are primary culprits.</p>
+<div class="space-y-2">
+<div class="flex justify-between items-center bg-surface-container-low p-2 rounded">
+<span class="font-body-md text-body-md text-on-surface">Muscle Strain</span>
+<span class="text-xs bg-surface-tint text-on-primary px-2 py-1 rounded-full">Common</span>
+</div>
+<div class="flex justify-between items-center bg-surface-container-low p-2 rounded">
+<span class="font-body-md text-body-md text-on-surface">Herniated Disc</span>
+<span class="text-xs bg-secondary text-on-secondary px-2 py-1 rounded-full">Structural</span>
+</div>
+</div>
+</div>
+<!-- Joint Pain Card -->
+<div class="bg-surface-container-lowest rounded-xl card-shadow p-md flex flex-col">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-10 h-10 bg-tertiary-fixed text-on-tertiary-fixed rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="front_hand">front_hand</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-background">Joint Pain</h4>
+</div>
+<p class="font-body-md text-body-md text-tertiary mb-4 flex-1">Inflammation or wear-and-tear of the cartilage and connecting tissues. Can present as localized warmth, swelling, or stiffness.</p>
+<div class="space-y-2">
+<div class="flex justify-between items-center bg-surface-container-low p-2 rounded">
+<span class="font-body-md text-body-md text-on-surface">Osteoarthritis</span>
+<span class="text-xs bg-surface-tint text-on-primary px-2 py-1 rounded-full">Common</span>
+</div>
+<div class="flex justify-between items-center bg-surface-container-low p-2 rounded">
+<span class="font-body-md text-body-md text-on-surface">Rheumatoid Arthritis</span>
+<span class="text-xs bg-error text-on-error px-2 py-1 rounded-full">Autoimmune</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Safety Checklist -->
+<section class="bg-surface-container rounded-xl p-md lg:p-lg">
+<div class="flex flex-col md:flex-row gap-lg items-center">
+<div class="flex-1 space-y-4">
+<div class="inline-flex items-center space-x-2 bg-error-container text-on-error-container px-3 py-1 rounded-full font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-sm" data-icon="warning">warning</span>
+<span>RED FLAGS</span>
+</div>
+<h3 class="font-h2 text-h2 text-on-background">When to see a doctor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Do not ignore pain accompanied by these symptoms. Seek immediate medical evaluation if you experience:</p>
+<ul class="space-y-3 font-body-md text-body-md text-on-background">
+<li class="flex items-center bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-error mr-3" data-icon="fever">thermometer</span>
+                                Pain accompanied by fever or chills
+                            </li>
+<li class="flex items-center bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-error mr-3" data-icon="sentiment_dissatisfied">sentiment_dissatisfied</span>
+                                Sudden, severe, or escalating pain
+                            </li>
+<li class="flex items-center bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-error mr-3" data-icon="accessibility">accessibility</span>
+                                Loss of bowel or bladder control
+                            </li>
+</ul>
+</div>
+<div class="w-full md:w-1/3 flex justify-center">
+<div class="w-48 h-48 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-error-container text-error">
+<span class="material-symbols-outlined text-6xl" data-icon="medical_services">medical_services</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinical Citations -->
+<section class="border-t border-outline-variant pt-md">
+<h4 class="font-label-caps text-label-caps text-tertiary mb-4">CLINICAL CITATIONS &amp; RESOURCES</h4>
+<div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-4 space-y-3 font-body-md text-body-md text-sm text-tertiary">
+<p class="flex items-start">
+<span class="material-symbols-outlined text-xs mt-1 mr-2" data-icon="menu_book">menu_book</span>
+<span>Deyo RA, Weinstein JN. Low back pain. N Engl J Med. 2001;344(5):363-370.</span>
+</p>
+<p class="flex items-start">
+<span class="material-symbols-outlined text-xs mt-1 mr-2" data-icon="menu_book">menu_book</span>
+<span>Hunter DJ, Bierma-Zeinstra S. Osteoarthritis. Lancet. 2019;393(10182):1745-1759.</span>
+</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] rounded-t-lg">
+<a class="flex flex-col items-center justify-center text-[#007BFF] dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20 rounded-xl px-3 py-1 hover:text-[#00D166] dark:hover:text-emerald-400 active:opacity-70 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-['Manrope'] text-[12px] font-medium">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-[#00D166] dark:hover:text-emerald-400 active:opacity-70 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="clinical_notes">clinical_notes</span>
+<span class="font-['Manrope'] text-[12px] font-medium">Index</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-[#00D166] dark:hover:text-emerald-400 active:opacity-70 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-['Manrope'] text-[12px] font-medium">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-[#00D166] dark:hover:text-emerald-400 active:opacity-70 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[12px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>
