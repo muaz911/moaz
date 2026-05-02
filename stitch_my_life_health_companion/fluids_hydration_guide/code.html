@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&family=Inter:wght@400;600&family=Manrope:wght@600;700&display=swap" rel="stylesheet"/>
+<title>Fluids &amp; Hydration Guide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#005224",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#131b2e",
+                        "primary": "#006d32",
+                        "surface-tint": "#006d32",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#fefcff",
+                        "on-primary-container": "#005324",
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-variant": "#d3e4fe",
+                        "secondary": "#0059bb",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#3f475c",
+                        "secondary-fixed": "#d8e2ff",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "primary-fixed-dim": "#30e375",
+                        "tertiary-container": "#aeb5cf",
+                        "on-primary-fixed": "#00210b",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "on-surface": "#0b1c30",
+                        "outline": "#6c7b6c",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-background": "#0b1c30",
+                        "surface-bright": "#f8f9ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#30e375",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#3c4a3d",
+                        "on-secondary-fixed": "#001a41",
+                        "primary-fixed": "#64ff92",
+                        "surface-dim": "#cbdbf5",
+                        "tertiary": "#565e74",
+                        "outline-variant": "#bbcbb9",
+                        "secondary-container": "#0070ea",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "inverse-surface": "#213145",
+                        "surface": "#f8f9ff",
+                        "primary-container": "#00d166",
+                        "on-secondary-fixed-variant": "#004493",
+                        "surface-container-low": "#eff4ff",
+                        "surface-container": "#e5eeff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "lg": "48px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "h3": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-body-md text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 h-16 bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+<button class="text-emerald-500 dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150 p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] antialiased text-lg font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">First Aid Guide</h1>
+<button class="text-emerald-500 dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150 p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[96px] pb-xl px-md max-w-container-max mx-auto flex flex-col gap-xl">
+<!-- Hero Section -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-h1 text-h1 text-on-surface">Fluids &amp; Hydration</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[800px]">Proper hydration is fundamental to human physiology. It regulates body temperature, transports vital nutrients to cells, and maintains optimal organ function. Understanding how to manage fluid intake is a critical component of preventative health.</p>
+</section>
+<!-- Bento Grid: Importance of Hydration -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col gap-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface">Cellular Function</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Water acts as the primary solvent for biochemical reactions, maintaining intracellular volume and enabling nutrient transport.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col gap-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">thermostat</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface">Thermoregulation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Adequate fluid levels are required to dissipate metabolic heat through perspiration, preventing dangerous core temperature spikes.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col gap-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface">Cardiovascular Health</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Hydration maintains blood plasma volume, ensuring optimal blood pressure and reducing cardiac strain during physical exertion.</p>
+</div>
+</section>
+<!-- Section: Natural Healthy Drinks -->
+<section class="flex flex-col gap-md">
+<h2 class="font-h2 text-h2 text-on-surface">Optimal Hydration Sources</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Card: Infused Water -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row border border-outline-variant/20">
+<div class="h-48 sm:h-auto sm:w-2/5 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A macro photography shot of crystal clear water infused with vibrant slices of cucumber, lemon, and fresh mint leaves. The scene is brightly lit with soft, diffused white light, emphasizing a clean, modern medical aesthetic. The background is a sterile, pure white surface, reflecting the app's crisp and hygienic corporate UI style. The colors are vivid yet natural, promoting a sense of refreshing health and vitality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRsOfaSXHtU09lOuTpp1CxihbGvtX_e4nFpkEEgasnjxFB9CC086_bdIGjMhJVbdBfG-t2LiQbYx6l2ZsA9vZBgDhQhbMMTIdXm_CqpdqAPccaLgdkmr3YGmOe-JhUNwldI_7csr4GJV80QTIM_kBaHmnfDtOJtmVPL8ufDfehfheGQ4cuvpqUOOirHQg8ELj9TskWYqCRZ4XA0J5566AjnpBDGGN6_oJkOeVo-ECiYWaqQKV5MvzvqllqHa3_mZOuUReeUl_HJ0"/>
+</div>
+<div class="p-md flex flex-col gap-sm justify-center sm:w-3/5">
+<h3 class="font-h3 text-h3 text-on-surface">Botanical Infusions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Enhance pure water with natural electrolytes and subtle flavors using cucumber, citrus, or mint. This encourages increased fluid intake without the negative metabolic impact of added refined sugars.</p>
+<div class="mt-auto pt-sm flex gap-xs">
+<span class="px-sm py-xs bg-surface-container rounded-full font-label-caps text-label-caps text-on-surface-variant">ZERO SUGAR</span>
+<span class="px-sm py-xs bg-surface-container rounded-full font-label-caps text-label-caps text-on-surface-variant">ANTIOXIDANTS</span>
+</div>
+</div>
+</div>
+<!-- Card: Electrolyte Solutions -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row border border-outline-variant/20">
+<div class="h-48 sm:h-auto sm:w-2/5 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A sleek, minimalist glass containing a specialized electrolyte hydration drink, with subtle effervescence rising to the top. The lighting is high-key and clinical, set against a pristine light blue background that matches the application's surface variant colors. The composition is highly symmetrical and precise, evoking a sense of scientific formulation and premium healthcare. The overall mood is calm, restorative, and professionally clinical." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANCBmlMhH4vb_GHVM-V36H6qGL6Vn5pkxFG3sk-dYADU8-9ua86RlRhBN_Us3zNc_0nSHJg92fGeI7e76UW_EhrisveWP5gbA-MbmNUUQlzutz6mqMKSJsZBGNJiiBx87YzcBmY_vDhsC3FuEBc-dkIgoUvTSwYgMWYyxy7uQuG-Ckl1-ERKKJJ4OXM7PQcVGtoYro6t1tiHG9Sm91bshZXi13YUuic4bwkQI0SFRkAXV10UxZG9ly3PfC_8ErpQ3PYbJdLP4YZzQ"/>
+</div>
+<div class="p-md flex flex-col gap-sm justify-center sm:w-3/5">
+<h3 class="font-h3 text-h3 text-on-surface">Isotonic Formulations</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Scientifically balanced solutions containing sodium, potassium, and magnesium. Essential for rapid rehydration following intense diaphoresis or gastrointestinal fluid loss.</p>
+<div class="mt-auto pt-sm flex gap-xs">
+<span class="px-sm py-xs bg-surface-container rounded-full font-label-caps text-label-caps text-on-surface-variant">MINERALS</span>
+<span class="px-sm py-xs bg-surface-container rounded-full font-label-caps text-label-caps text-on-surface-variant">RAPID ABSORPTION</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Symptoms of Dehydration -->
+<section class="flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<h2 class="font-h2 text-h2 text-on-surface">Clinical Signs of Dehydration</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Early recognition of fluid deficit is critical to prevent systemic complications.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-sm md:gap-md">
+<!-- Symptom 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col border border-outline-variant/20">
+<div class="h-32 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A close-up, abstract medical illustration depicting the concept of a dry mouth, using cracked, arid earth textures blended with subtle human anatomical shapes. The color palette utilizes desaturated tones with soft, muted lighting to convey discomfort without being overly graphic. The image adheres to a modern, corporate medical aesthetic, avoiding harsh shadows and maintaining a clean, informative presentation. The style is highly professional and suitable for patient education materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCnjZ-BpEKqxgig-U4gVwJZGGbNpNsHVYNm-VNbi26MoJZNB3qc61b-4ZtMH130tagDIKOkGiSh2PWaZu_MeYgcK2GoWcpOpnYGZKJGXND5KWoig882lbKNMqWpp7m35P5DzbNfk7Cu7RClEoxbOZxRAjre6rAzpyNkDz6OFbptSTlrlJ291FalNK2jC1SSUgIa3PL56yFI2cEBrGMBExMnUiVUSeqv9a_RwCioNunM4rU8n0gtVw0VRuTM-6tETA_pDFIIU0x9R4"/>
+</div>
+<div class="p-sm md:p-md">
+<h4 class="font-label-caps text-label-caps text-error mb-xs">EARLY INDICATOR</h4>
+<h3 class="font-h3 text-h3 text-on-surface text-[18px]">Xerostomia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px] mt-xs">Severe dry mouth and reduced salivary gland output.</p>
+</div>
+</div>
+<!-- Symptom 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col border border-outline-variant/20">
+<div class="h-32 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A conceptual medical photograph illustrating a headache, featuring a translucent human head profile with subtle, glowing red indicators around the temples. The background is a pristine, clinical white, illuminated by bright, even studio lighting. The image incorporates precise geometric lines and minimal styling to reflect a high-end, modern healthcare application. The visual approach is scientific, clean, and highly sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDBqg2D3d-Q3yddGQKAv7hEELlmD3CNhJ4MWaAYQEsU1TbfSV3cq57kBRY3f2kduGi_zOeSuLt3VE-J9ElWtFFWhawHejj9Hy_L2y5s_lleNVivXMmrH69LAgG2Z0aKa95FfSEmM9PlQNPOist8feMsv82qMn1OhGOEwvWW6o38IwjXscYSdOLgabPu278ibeEyheyluKD1dKVMoMGBFBjVDRvOFOkOOqN_f5hLe8EvtEakyFOiKWGnyWBZO55_wdU4hEf39wvdYs"/>
+</div>
+<div class="p-sm md:p-md">
+<h4 class="font-label-caps text-label-caps text-error mb-xs">NEUROLOGICAL</h4>
+<h3 class="font-h3 text-h3 text-on-surface text-[18px]">Cephalalgia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px] mt-xs">Headaches resulting from temporary brain contraction due to fluid loss.</p>
+</div>
+</div>
+<!-- Symptom 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col border border-outline-variant/20">
+<div class="h-32 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A high-quality, softly focused photograph of a person resting their head in their hands, conveying a sense of profound fatigue and lethargy. The lighting is cool and subdued, emphasizing an atmosphere of exhaustion while maintaining a clean, modern aesthetic. The subject is situated in a minimalist, bright room with lots of white space, aligning with the app's clean UI design. The visual tone is empathetic yet clinical and detached." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdJUqfjaUUENLkEd6-tq9f6tvVZYCCj-0sQ1jPglIqkhI5YsjILxnfNJu5cB5BOakIHtagRBnWXjacAwCK0y3o2BatuMwZkjecySqwRisoMyWYkRZqFJNDhCdcvBaaqviSMgLk7GNJWz4hAoLv1vPrPooy_JXP8jo6IHJRkr2tL4OzK2UUZglcyN-BfGE111ZZyd8nxM75oFpL4tFThZ0W7fn1ouDCvuw7d-CpfLPo8LUnQzxp0eAxhwe5KYb2VQepBX9kgHsyasM"/>
+</div>
+<div class="p-sm md:p-md">
+<h4 class="font-label-caps text-label-caps text-error mb-xs">SYSTEMIC</h4>
+<h3 class="font-h3 text-h3 text-on-surface text-[18px]">Lethargy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px] mt-xs">Profound fatigue and decreased physical stamina as circulation slows.</p>
+</div>
+</div>
+<!-- Symptom 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col border border-outline-variant/20">
+<div class="h-32 bg-surface-variant relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="An abstract visual representation of dizziness and vertigo, utilizing soft, blurred concentric circles and light flares in cool blue and white tones. The composition is clean and minimalist, avoiding visual clutter to adhere to a professional medical aesthetic. The lighting is bright and ethereal, suggesting an imbalance in equilibrium in a clinical, non-threatening manner. The style perfectly matches a modern health app's preference for calm, abstract educational graphics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGyDVXJKI48WpDE5erZjRSI56B8sn8VmO1RWVsyMSCZYgRNMd0HGuyyXQSWlbuRBtdzrZzYVso5dJ1YpyP9thHABYuIo4VtwK7RgX49oEGBX79CfRBoW2ZYgdNhUE1yevs44rRnVclIT1EntAhwcxGmoq5YPyShMnj0dJFMU7IpN1IQwiOBsHbmByTz-kpAyCZNs1kVCjZ-EnrPnqW2rn5omuKsZZHS4EaPHYyxsEx22vREhFjHP_Fl5N0U1kMJVUKg1Eqta-EK0w"/>
+</div>
+<div class="p-sm md:p-md">
+<h4 class="font-label-caps text-label-caps text-error mb-xs">ACUTE</h4>
+<h3 class="font-h3 text-h3 text-on-surface text-[18px]">Vertigo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px] mt-xs">Dizziness and postural hypotension when standing quickly.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Video Placeholder -->
+<section class="flex flex-col gap-md">
+<h2 class="font-h2 text-h2 text-on-surface">Expert Overview</h2>
+<div class="relative w-full max-w-[800px] aspect-video bg-surface-variant rounded-xl overflow-hidden shadow-[0px_10px_30px_rgba(15,23,42,0.1)] group cursor-pointer border border-outline-variant/10">
+<img class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300" data-alt="A wide, cinematic establishing shot of a modern, state-of-the-art medical clinic interior, featuring expansive windows and clean, white minimalist furniture. The room is bathed in natural, bright daylight, highlighting the sterile yet welcoming environment. Soft green accents, matching the app's primary color palette, are strategically placed throughout the space. The mood is calm, professional, and highly reassuring, designed as a premium video thumbnail for a healthcare guide." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtI-zthGm6MOfmlLjchriiwGm8Hkh64J0brJKn_bKrmMljrjLVlZlvDwBbN8S7ru9jpcEH4qakr4dbk9HJMf3svOtNA6ceuEh-x7tGQjf690k34f27KbYS-MEdflVSJxijnWecRunyKfG_R7WrI-mlrUYoMy0OE22p9kpdLXi6qcZOrEgkipJNCgGq2B6_6bU-Z2ijfWvwkCq8okt2UHGVRIIo2meLvQNcIYyJjOmTRt5JoJhl7kX86j3NW26BmHdok7E2xgGz8jw"/>
+<!-- Dark Overlay for better button contrast -->
+<div class="absolute inset-0 bg-on-surface/20 group-hover:bg-on-surface/10 transition-colors duration-300"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-on-primary shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-md bg-gradient-to-t from-on-surface/80 to-transparent">
+<h3 class="font-h3 text-h3 text-surface-container-lowest">Understanding Daily Fluid Requirements</h3>
+<p class="font-body-md text-body-md text-surface-container-lowest/80">Dr. Sarah Jenkins • 4:12</p>
+</div>
+</div>
+</section>
+</main>
+</body></html>

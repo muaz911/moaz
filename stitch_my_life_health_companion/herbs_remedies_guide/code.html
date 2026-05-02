@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Inter:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<title>First Aid Guide - Herbs and Natural Remedies</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#005224",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#131b2e",
+                        "primary": "#006d32",
+                        "surface-tint": "#006d32",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#fefcff",
+                        "on-primary-container": "#005324",
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-variant": "#d3e4fe",
+                        "secondary": "#0059bb",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#3f475c",
+                        "secondary-fixed": "#d8e2ff",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "primary-fixed-dim": "#30e375",
+                        "tertiary-container": "#aeb5cf",
+                        "on-primary-fixed": "#00210b",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "on-surface": "#0b1c30",
+                        "outline": "#6c7b6c",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-background": "#0b1c30",
+                        "surface-bright": "#f8f9ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#30e375",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#3c4a3d",
+                        "on-secondary-fixed": "#001a41",
+                        "primary-fixed": "#64ff92",
+                        "surface-dim": "#cbdbf5",
+                        "tertiary": "#565e74",
+                        "outline-variant": "#bbcbb9",
+                        "secondary-container": "#0070ea",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "inverse-surface": "#213145",
+                        "surface": "#f8f9ff",
+                        "primary-container": "#00d166",
+                        "on-secondary-fixed-variant": "#004493",
+                        "surface-container-low": "#eff4ff",
+                        "surface-container": "#e5eeff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "lg": "48px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "h3": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-0 font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-md h-16 bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+<button class="flex items-center justify-center w-10 h-10 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150 text-emerald-500 dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="font-['Manrope'] antialiased text-lg font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
+            First Aid Guide
+        </div>
+<button class="flex items-center justify-center w-10 h-10 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150 text-emerald-500 dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 px-md max-w-container-max mx-auto md:px-lg">
+<!-- Page Header -->
+<section class="mb-lg">
+<h1 class="font-h1 text-h1 text-on-surface mb-sm">Herbs &amp; Natural Remedies</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Evidence-based botanical interventions for common minor ailments. Always consult a healthcare professional before beginning any herbal regimen, especially if pregnant or on medication.</p>
+</section>
+<!-- Bento Grid Layout for Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-xl">
+<!-- Video Preparation Card (Large Span) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] overflow-hidden flex flex-col">
+<div class="relative w-full aspect-video bg-surface-container-high group cursor-pointer">
+<!-- Video Thumbnail Placeholder -->
+<img alt="Preparation of herbal tea" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A professional, high-quality, cinematic still of hot water being poured from a sleek modern kettle into a glass teacup containing dried chamomile flowers and ginger root. The setting is a clean, bright, modern kitchen with white marble countertops. Soft, natural daylight streams in, creating a calm, clinical yet inviting aesthetic. The color palette features vibrant greens from fresh herbs against pristine white and cool blue-grey backgrounds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgiWWNeJaDJyo6O1C9h9-7wopEqTiaEm0lpNKbBGo1I596duF_tSkejZPQhdfgeDufYZ9ytZ10Vw11ze51clNbTpJTm_oHSxqvBbajlWoF_ZqBt-US07kZfnTYZ3gNKU2O_gwOHoOgDa4EMP9Pv57ksHEPyGwJUHTsHDLgIYa0_pPOHycZetFBfbNlvlaeDYrTEQxIqNLKGmozbxMmOVAxWPv3CTMg-vXxpkW052qj_c4kW117f6qA1MV1kNQrtwRiTsRVFU_1lgI"/>
+<!-- Play Button Overlay -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg backdrop-blur-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="p-md">
+<div class="flex items-center gap-xs mb-sm">
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-label-caps rounded-full">TUTORIAL</span>
+<span class="text-on-surface-variant font-body-md text-[14px]">4:20 MIN</span>
+</div>
+<h2 class="font-h3 text-h3 text-on-surface mb-xs">Standardized Herbal Decoction Protocol</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">A step-by-step clinical guide to extracting maximum therapeutic compounds from dried roots and tough plant materials through proper simmering techniques.</p>
+</div>
+</div>
+<!-- Quick Reference Card (Side Span) -->
+<div class="md:col-span-4 bg-primary-container text-on-primary-container rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col">
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-[28px]" data-icon="warning">warning</span>
+<h3 class="font-h3 text-h3">Contraindications</h3>
+</div>
+<ul class="space-y-sm flex-grow">
+<li class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-[20px] mt-1" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Ensure correct botanical identification.</span>
+</li>
+<li class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-[20px] mt-1" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Check for potential drug interactions.</span>
+</li>
+<li class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-[20px] mt-1" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Monitor for allergic responses.</span>
+</li>
+</ul>
+<button class="mt-md w-full bg-on-primary-container text-on-primary font-body-md text-body-md font-semibold py-3 px-4 rounded-lg hover:opacity-90 transition-opacity">
+                    View Full Safety Guide
+                </button>
+</div>
+</div>
+<!-- Medicinal Herbs List -->
+<section class="mb-xl">
+<div class="flex items-center justify-between mb-md border-b border-outline-variant pb-xs">
+<h2 class="font-h2 text-h2 text-on-surface">Materia Medica Index</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant">SORT BY: EFFICACY</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Herb Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(15,23,42,0.05)] overflow-hidden flex flex-col group">
+<div class="h-48 relative overflow-hidden bg-surface-container">
+<img alt="Zingiber officinale" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up clinical studio photography of fresh ginger root and slices on a pristine white background. The lighting is bright, even, and slightly cool, emphasizing the texture and golden-yellow interior of the rhizome. The aesthetic is clean, medical, and minimalist, fitting a modern health app. Subtle shadows ground the object, preventing it from looking isolated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUPOjbXuAV4kpJyUZb8P5hO3ii9RVTCj6pYn7HdPVHSU6U9IZhDYQvujIGcTuTPVMl-_HbSTrOgborfewTDnXA1EMlE5tPzsV_zzopo4cxohaTrwcqYUlS8CWV5LPIakD55c6xIJHljqbN80OvvO2eRFqce46r8jVJP4ST2Plff18QlxRellkWoyhJ8QI1taNc8NWFfinpvr6VBsW-_Op44sc-RzwpcyBWAXMmzjxDhNRAmZdyBJZu4Kl9VXWHE46F0hhQ4wkgzKU"/>
+<div class="absolute top-sm right-sm bg-white/90 backdrop-blur px-2 py-1 rounded text-[10px] font-label-caps text-on-surface tracking-wider">RHIZOME</div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex items-center justify-between mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Ginger</h3>
+<span class="material-symbols-outlined text-primary" data-icon="local_pharmacy">local_pharmacy</span>
+</div>
+<p class="font-body-md text-[14px] text-tertiary italic mb-sm">Zingiber officinale</p>
+<div class="mb-sm">
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">ANTIEMETIC</span>
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">ANTI-INFLAMMATORY</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Clinically proven to alleviate nausea, motion sickness, and dyspepsia. Acts on serotonin receptors in the gastrointestinal tract.</p>
+<div class="mt-md pt-sm border-t border-outline-variant/30 flex justify-between items-center text-sm">
+<span class="text-on-surface font-semibold text-[14px]">Dosage:</span>
+<span class="text-on-surface-variant text-[14px]">1-2g dried / day</span>
+</div>
+</div>
+</div>
+<!-- Herb Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(15,23,42,0.05)] overflow-hidden flex flex-col group">
+<div class="h-48 relative overflow-hidden bg-surface-container">
+<img alt="Matricaria chamomilla" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Macro photography of dried chamomile flowers arranged neatly on a light blue-grey surface. The image is brightly lit with soft, diffused light, highlighting the yellow centers and white petals of the flowers. The composition is highly structured and organized, reflecting a scientific and methodical approach to herbal medicine. The overall tone is calm, sterile, and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOb0E6-TFEwuCf4KpNoidL310rvWxhBXzqe4JS3Z4xkofpQSVRGVaXWQ7HboABcDs4zQZ0-DhjNnGrwyjhvBX7SSAHFojk3fqEBo_olVWwtR1j0dcAxXvGcUZx_8sGcTFugpEfafhMBfdUiqo1T4Dw_qu1kPjgJU5_G_HxyHQR6E42Nn3ADmoMD6siGKswft5F2x0XSfSNo62KidTvoFFLlIAoKEEahFfhWgg77tJoNNumLf2mbY4xRr26FkX_-GMFvHAi6Aa52-0"/>
+<div class="absolute top-sm right-sm bg-white/90 backdrop-blur px-2 py-1 rounded text-[10px] font-label-caps text-on-surface tracking-wider">FLOWER</div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex items-center justify-between mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Chamomile</h3>
+<span class="material-symbols-outlined text-primary" data-icon="bedtime">bedtime</span>
+</div>
+<p class="font-body-md text-[14px] text-tertiary italic mb-sm">Matricaria chamomilla</p>
+<div class="mb-sm">
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">SEDATIVE</span>
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">SPASMOLYTIC</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Contains apigenin, which binds to benzodiazepine receptors to induce mild sedation. Effective for insomnia and mild gastrointestinal spasms.</p>
+<div class="mt-md pt-sm border-t border-outline-variant/30 flex justify-between items-center text-sm">
+<span class="text-on-surface font-semibold text-[14px]">Dosage:</span>
+<span class="text-on-surface-variant text-[14px]">3g dried / 150ml</span>
+</div>
+</div>
+</div>
+<!-- Herb Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(15,23,42,0.05)] overflow-hidden flex flex-col group">
+<div class="h-48 relative overflow-hidden bg-surface-container">
+<img alt="Mentha piperita" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A clean, minimalist studio shot of fresh peppermint leaves resting on a plain white laboratory counter. Beside the leaves is a small, amber glass dropper bottle containing essential oil. The lighting is crisp and cool, casting soft shadows. The visual aesthetic is modern, hygienic, and precise, suitable for a clinical health application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhxiAxgTUcbmHpP58YYvoWywa6XWm9n-IdbRJcrj199LFTSVixczncYYsZ_Pk2UyYezPLrygfUG6gLh7ayX8EVT1lhwWCdmzxPn9KvhOf4VYT-hnZpaYX1glBjFLxiU_xxfP3bL7VgV3-syNMYxz6ocFX1gDwYnIRZdYN0nmHxKh7_qYAjWFkHDoanijs477yCPWF85WnEkP9tu8QIjo8EdgVeOF0lY6ET5Q4goa-tG_fCe0KYYhN5TfCmYb2YqJqFb_vxN_lW_94"/>
+<div class="absolute top-sm right-sm bg-white/90 backdrop-blur px-2 py-1 rounded text-[10px] font-label-caps text-on-surface tracking-wider">LEAF / OIL</div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex items-center justify-between mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Peppermint</h3>
+<span class="material-symbols-outlined text-primary" data-icon="air">air</span>
+</div>
+<p class="font-body-md text-[14px] text-tertiary italic mb-sm">Mentha piperita</p>
+<div class="mb-sm">
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">CARMINATIVE</span>
+<span class="inline-block px-2 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-[10px] rounded mr-1 mb-1">ANALGESIC</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Menthol component relaxes gastrointestinal smooth muscle. Indicated for IBS symptoms and tension-type headaches (topical application).</p>
+<div class="mt-md pt-sm border-t border-outline-variant/30 flex justify-between items-center text-sm">
+<span class="text-on-surface font-semibold text-[14px]">Dosage:</span>
+<span class="text-on-surface-variant text-[14px]">1.5-3g dried / day</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only based on Shell Visibility Rules - Suppressed here because this is a sub-page/details screen with a back button, not a top-level destination) -->
+</body></html>
