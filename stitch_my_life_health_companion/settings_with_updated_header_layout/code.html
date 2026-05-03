@@ -1,0 +1,442 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>My Life - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#dce9ff",
+                        "primary-fixed-dim": "#30e375",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "on-secondary-container": "#fefcff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary-fixed": "#d8e2ff",
+                        "tertiary": "#565e74",
+                        "surface-container-highest": "#d3e4fe",
+                        "surface-container": "#e5eeff",
+                        "on-surface": "#0b1c30",
+                        "on-primary-fixed": "#00210b",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#001a41",
+                        "on-error": "#ffffff",
+                        "outline": "#6c7b6c",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f8f9ff",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#006d32",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "on-background": "#0b1c30",
+                        "inverse-primary": "#30e375",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "surface-container-low": "#eff4ff",
+                        "surface-dim": "#cbdbf5",
+                        "background": "#f8f9ff",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary-fixed": "#131b2e",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#213145",
+                        "tertiary-container": "#aeb5cf",
+                        "surface-tint": "#006d32",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d3e4fe",
+                        "outline-variant": "#bbcbb9",
+                        "on-primary-fixed-variant": "#005224",
+                        "tertiary-fixed": "#dae2fd",
+                        "on-tertiary-container": "#3f475c",
+                        "on-primary": "#ffffff",
+                        "secondary": "#0059bb",
+                        "secondary-container": "#0070ea",
+                        "primary-container": "#00d166",
+                        "on-secondary-fixed-variant": "#004493",
+                        "on-primary-container": "#005324",
+                        "primary-fixed": "#64ff92",
+                        "on-surface-variant": "#3c4a3d",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "container-max": "1200px",
+                        "base": "8px",
+                        "xl": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h3": ["Manrope"],
+                        "h1": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #F8FAFC;
+        }
+        /* Hide accordion content by default */
+        .accordion-content {
+            display: none;
+        }
+        /* Show when peer checkbox is checked */
+        .peer:checked ~ .accordion-content {
+            display: block;
+        }
+        /* Rotate chevron */
+        .peer:checked ~ .accordion-header .chevron {
+            transform: rotate(180deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased md:pb-0 pt-16 md:pt-0">
+<!-- TopAppBar -->
+<header class="bg-[#F8FAFC] dark:bg-slate-950 font-manrope antialiased tracking-tight fixed top-0 w-full z-50 border-b border-slate-200 dark:border-slate-800 flat no shadows flex justify-between items-center px-4 h-16 max-w-container-max mx-auto left-0 right-0"><div class="flex justify-between items-center px-4 h-16 w-full max-w-container-max mx-auto gap-1">
+<div class="text-xl font-black text-[#00D166] flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="monitor_heart" style="">monitor_heart</span><div><span style="font-family: ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: -0.4px;" class="">My Life</span></div></div>
+<div class="flex items-center gap-1">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style="">
+<span class="material-symbols-outlined" style="">notifications</span>
+</button>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style="">
+<span class="material-symbols-outlined" style="">settings</span>
+</button>
+<div class="w-px h-6 bg-slate-200 dark:bg-slate-800 mx-1"></div>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full overflow-hidden w-10 h-10 bg-surface-variant flex items-center justify-center" style="">
+<span class="material-symbols-outlined text-on-surface-variant" style="">person</span>
+</button>
+</div>
+</div></header>
+<!-- Main Layout -->
+<main class="max-w-[1200px] mx-auto px-4 md:px-gutter py-8 md:py-12">
+<div class="mb-lg"><button class="-ml-2 mb-4 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style=""><span class="material-symbols-outlined" style="">arrow_back</span></button>
+<h1 class="font-h1 text-h1 text-on-surface" style="">Settings</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2" style="">Manage your account preferences, connected devices, and privacy settings.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden lg:block lg:col-span-3 sticky top-24">
+<nav class="flex flex-col space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-surface-container-high text-primary-fixed-dim font-body-md font-medium transition-colors" href="#profile" style="">
+<span class="material-symbols-outlined" style="">person</span>
+                        Profile
+                    </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md" href="#preferences" style="">
+<span class="material-symbols-outlined" style="">tune</span>
+                        Preferences
+                    </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md" href="#devices" style="">
+<span class="material-symbols-outlined" style="">devices_wearables</span>
+                        Connected Devices
+                    </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md" href="#notifications" style="">
+<span class="material-symbols-outlined" style="">notifications</span>
+                        Notifications
+                    </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md" href="#privacy" style="">
+<span class="material-symbols-outlined" style="">security</span>
+                        Privacy &amp; Security
+                    </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md" href="#support" style="">
+<span class="material-symbols-outlined" style="">help</span>
+                        Support
+                    </a>
+</nav>
+</aside>
+<!-- Settings Content -->
+<div class="lg:col-span-9 space-y-8">
+<!-- Profile Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-6 md:p-8" id="profile">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-h3 text-h3 text-on-surface" style="">Edit Profile</h2>
+<button class="hover:bg-slate-100 transition-colors p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style=""><span class="material-symbols-outlined" style="">share</span></button></div>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-6 mb-8">
+<div class="relative group">
+<img alt="John Doe" class="w-24 h-24 rounded-full object-cover border-4 border-surface" data-alt="A close-up, highly detailed portrait of a professional individual serving as a user avatar. The image features a clean, modern aesthetic with soft, bright lighting consistent with a corporate health application. The background is a subtle, neutral tone, ensuring the focus remains on the user, creating a calm and professional mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVB1DIq4ucBlyb4ijH8hhCQtfECdWteTLpIH29tAA8DafuOftzUfSJYmrZUkJuJqwPWQVuufpr-bz1Sl7TZGDoZuLmAEaVCLG_ImMBLXTpumhLSnReLNJPCVQpb7HTB0D91qTgrCZY7DU_GXgh3Kvkd965hBgqButV2HjJNLw9ikyv6HYv_cgx2hUlbClbcTZkQMywSNrA4qfY9z_60rlYOxMLhlP8AjY3aEt6wi0AaFNYBzQC5-ZFS6ccL8CSglzvUxQs17yNGpo" style="">
+<button class="absolute bottom-0 right-0 bg-secondary-container text-on-secondary-container p-2 rounded-full shadow-sm hover:opacity-90 transition-opacity" style="">
+<span class="material-symbols-outlined text-[16px]" style="">edit</span>
+</button>
+</div>
+<div class="flex-1 w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" style="">FULL NAME</label>
+<input class="w-full bg-white border border-slate-600/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container outline-none transition-colors" type="text" value="John Doe" placeholder="moaz mohamed">
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" style="">EMAIL ADDRESS</label>
+<input class="w-full bg-white border border-slate-600/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container outline-none transition-colors" type="email" value="john.doe@example.com" placeholder="moazedu0@gmail.com">
+</div><div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" style="">PHONE NUMBER</label><input class="w-full bg-white border border-slate-600/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container outline-none transition-colors" placeholder="+201064052618" type="tel"></div><div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" style="">AGE</label>
+<input class="w-full bg-white border border-slate-600/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container outline-none transition-colors" placeholder="19" type="number">
+</div>
+<div>
+<div class="relative mb-4 border border-slate-200 rounded-lg overflow-hidden">
+<input checked="" class="peer sr-only" id="conditions-accordion" type="checkbox">
+<label class="accordion-header flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors" for="conditions-accordion" style="">
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="">MEDICAL CONDITIONS (OPTIONAL)</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 chevron" style="">expand_more</span>
+</label>
+<div class="accordion-content bg-white p-4 pt-0 border-t border-slate-100">
+<div class="flex flex-col gap-2 mt-4">
+<div class="flex items-center justify-between bg-error-container text-on-error-container px-4 py-3 rounded-lg font-body-md font-medium border border-error/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="">emergency_home</span>
+<span class="" style="">Hypertension</span>
+</div>
+<button class="material-symbols-outlined text-[18px] opacity-60 hover:opacity-100" style="">close</button>
+</div>
+<div class="flex items-center justify-between bg-secondary-container/10 text-on-secondary-fixed-variant px-4 py-3 rounded-lg font-body-md font-medium border border-secondary/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="">monitor_heart</span>
+<span class="" style="">Diabetes</span>
+</div>
+<button class="material-symbols-outlined text-[18px] opacity-60 hover:opacity-100" style="">close</button>
+</div>
+<button class="flex items-center justify-center gap-2 w-full px-4 py-3 border-2 border-dashed border-outline-variant rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:border-secondary transition-all font-body-md font-medium mt-2" style="">
+<span class="material-symbols-outlined" style="">add</span>
+                    Add Condition
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Medications Accordion -->
+<div class="relative mb-8 border border-slate-200 rounded-lg overflow-hidden">
+<input checked="" class="peer sr-only" id="medications-accordion" type="checkbox">
+<label class="accordion-header flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors" for="medications-accordion" style="">
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="">MEDICATIONS</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 chevron" style="">expand_more</span>
+</label>
+<div class="accordion-content bg-white p-4 border-t border-slate-100">
+<!-- Cardiology -->
+<div class="mb-4">
+<h4 class="font-body-md font-semibold text-on-surface mb-2" style="">Cardiology</h4>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between bg-surface-container-low text-on-surface px-4 py-3 rounded-lg font-body-md font-medium border border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary" style="">medication</span>
+<span class="" style="">Lisinopril 10mg (Daily)</span>
+</div>
+<button class="material-symbols-outlined text-[18px] text-on-surface-variant hover:text-error transition-colors" style="">close</button>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low text-on-surface px-4 py-3 rounded-lg font-body-md font-medium border border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary" style="">medication</span>
+<span class="" style="">Atorvastatin 20mg (Nightly)</span>
+</div>
+<button class="material-symbols-outlined text-[18px] text-on-surface-variant hover:text-error transition-colors" style="">close</button>
+</div>
+</div>
+</div>
+<!-- ENT -->
+<div class="mb-4">
+<h4 class="font-body-md font-semibold text-on-surface mb-2" style="">ENT</h4>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between bg-surface-container-low text-on-surface px-4 py-3 rounded-lg font-body-md font-medium border border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary" style="">medication_liquid</span>
+<span class="" style="">Fluticasone Nasal Spray (As needed)</span>
+</div>
+<button class="material-symbols-outlined text-[18px] text-on-surface-variant hover:text-error transition-colors" style="">close</button>
+</div>
+</div>
+</div>
+<!-- Vascular -->
+<div class="mb-4">
+<h4 class="font-body-md font-semibold text-on-surface mb-2" style="">Vascular</h4>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between bg-surface-container-low text-on-surface px-4 py-3 rounded-lg font-body-md font-medium border border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary" style="">prescriptions</span>
+<span class="" style="">Aspirin 81mg (Daily)</span>
+</div>
+<button class="material-symbols-outlined text-[18px] text-on-surface-variant hover:text-error transition-colors" style="">close</button>
+</div>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 w-full px-4 py-3 border-2 border-dashed border-outline-variant rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:border-secondary transition-all font-body-md font-medium mt-4" style="">
+<span class="material-symbols-outlined" style="">add</span>
+            Add Medication
+        </button>
+</div>
+</div>
+<div class="flex justify-end">
+<button class="bg-primary-container text-on-primary-container font-body-md font-medium px-6 py-2 rounded-lg hover:opacity-90 transition-opacity" style="">Save Changes</button>
+</div>
+</section>
+<!-- Preferences Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-6 md:p-8" id="preferences">
+<h2 class="font-h3 text-h3 text-on-surface mb-6" style="">Preferences</h2>
+<div class="space-y-6">
+<div class="flex items-center justify-between py-4 border-b border-slate-100">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">Language</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" style="">Select your preferred language.</p>
+</div>
+<select class="bg-surface border border-slate-600/20 rounded-lg px-4 py-2 font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container outline-none appearance-none pr-10 relative">
+<option>English</option>
+<option>Spanish</option>
+<option>French</option>
+</select>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">Units</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" style="">Choose your measurement system.</p>
+</div>
+<div class="flex bg-surface rounded-lg p-1 border border-slate-100">
+<button class="px-4 py-1.5 rounded-md bg-white shadow-sm font-body-md text-primary-fixed-dim font-medium" style="">Metric</button>
+<button class="px-4 py-1.5 rounded-md text-on-surface-variant hover:text-on-surface font-body-md" style="">Imperial</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Connected Devices Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-0 md:p-0 overflow-hidden" id="devices">
+<div class="relative">
+<input checked="" class="peer sr-only" id="devices-accordion" type="checkbox">
+<label class="accordion-header flex items-center justify-between p-6 md:p-8 cursor-pointer bg-white hover:bg-slate-50 transition-colors" for="devices-accordion" style="">
+<h2 class="font-h3 text-h3 text-on-surface m-0" style="">Connected Devices</h2>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 chevron text-2xl" style="">expand_more</span>
+</label>
+<div class="accordion-content bg-white p-6 md:p-8 pt-0 border-t border-slate-100">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 mt-6">
+<!-- Device Card -->
+<div class="border border-slate-200 rounded-lg p-4 flex flex-col items-center text-center hover:border-primary-container transition-colors cursor-pointer bg-surface/50 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-4xl text-on-surface mb-3 relative z-10" style="">watch</span>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium relative z-10" style="">Apple Watch</h3>
+<span class="inline-flex items-center gap-1 mt-2 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-[12px] font-medium relative z-10" style="">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                                            Connected
+                                        </span>
+</div>
+<!-- Device Card -->
+<div class="border border-slate-200 rounded-lg p-4 flex flex-col items-center text-center hover:border-primary-container transition-colors cursor-pointer relative overflow-hidden group">
+<span class="material-symbols-outlined text-4xl text-on-surface mb-3" style="">watch</span>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">WHOOP</h3>
+<span class="inline-flex items-center gap-1 mt-2 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-[12px] font-medium" style="">
+                                            Not Connected
+                                        </span>
+</div>
+<!-- Device Card -->
+<div class="border border-slate-200 rounded-lg p-4 flex flex-col items-center text-center hover:border-primary-container transition-colors cursor-pointer relative overflow-hidden group">
+<span class="material-symbols-outlined text-4xl text-on-surface mb-3" style="">watch</span>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">Fitbit</h3>
+<span class="inline-flex items-center gap-1 mt-2 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-[12px] font-medium" style="">
+                                            Not Connected
+                                        </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Notifications Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-6 md:p-8" id="notifications">
+<h2 class="font-h3 text-h3 text-on-surface mb-6" style="">Notifications</h2>
+<div class="space-y-4">
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-tertiary mt-1" style="">schedule</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">Daily Reminders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" style="">Get notified to log your daily health metrics.</p>
+</div>
+</div>
+<!-- Custom Toggle -->
+<label class="relative inline-flex items-center cursor-pointer" style="">
+<input checked="" class="sr-only peer" type="checkbox" value="">
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-tertiary mt-1" style="">warning</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium" style="">Health Alerts</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" style="">Receive alerts when metrics deviate from normal ranges.</p>
+</div>
+</div>
+<!-- Custom Toggle -->
+<label class="relative inline-flex items-center cursor-pointer" style="">
+<input checked="" class="sr-only peer" type="checkbox" value="">
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Privacy & Security Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-6 md:p-8" id="privacy">
+<h2 class="font-h3 text-h3 text-on-surface mb-6" style="">Privacy &amp; Security</h2>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between p-4 hover:bg-surface rounded-lg transition-colors group text-left" style="">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" style="">folder_shared</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium" style="">Data Sharing</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform" style="">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-surface rounded-lg transition-colors group text-left" style="">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" style="">key</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium" style="">Change Password</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform" style="">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Support Section -->
+<section class="bg-white rounded-[16px] shadow-[0px_4px_20px_rgba(15,23,42,0.05)] p-6 md:p-8" id="support">
+<h2 class="font-h3 text-h3 text-on-surface mb-6" style="">Support</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 p-4 border border-slate-200 rounded-lg hover:border-secondary-container hover:text-secondary-container transition-colors text-on-surface font-body-md font-medium" style="">
+<span class="material-symbols-outlined" style="">help_center</span>
+                            Help Center
+                        </button>
+<button class="flex items-center justify-center gap-2 p-4 border border-slate-200 rounded-lg hover:border-secondary-container hover:text-secondary-container transition-colors text-on-surface font-body-md font-medium" style="">
+<span class="material-symbols-outlined" style="">info</span>
+                            About My Life
+                        </button>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+</body></html>
