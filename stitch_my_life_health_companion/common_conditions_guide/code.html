@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Common Conditions - Medical Education Guide</title>
+<!-- Resource Hints for Performance -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.tailwindcss.com">
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<!-- Consolidated Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700;900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#565e74",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#001a41",
+                    "secondary-fixed": "#d8e2ff",
+                    "outline-variant": "#bbcbb9",
+                    "secondary-fixed-dim": "#adc7ff",
+                    "secondary-container": "#0070ea",
+                    "on-secondary-fixed-variant": "#004493",
+                    "background": "#f8f9ff",
+                    "surface-container": "#e5eeff",
+                    "primary-fixed-dim": "#30e375",
+                    "on-tertiary-fixed": "#131b2e",
+                    "on-primary-fixed": "#00210b",
+                    "tertiary-fixed": "#dae2fd",
+                    "surface-tint": "#006d32",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "primary-container": "#00d166",
+                    "surface-variant": "#d3e4fe",
+                    "surface-container-low": "#eff4ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#d3e4fe",
+                    "primary": "#006d32",
+                    "on-surface-variant": "#3c4a3d",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#aeb5cf",
+                    "on-primary-fixed-variant": "#005224",
+                    "primary-fixed": "#64ff92",
+                    "outline": "#6c7b6c",
+                    "on-primary-container": "#005324",
+                    "inverse-primary": "#30e375",
+                    "on-secondary-container": "#fefcff",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "inverse-surface": "#213145",
+                    "on-background": "#0b1c30",
+                    "on-error-container": "#93000a",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#dce9ff",
+                    "error": "#ba1a1a",
+                    "secondary": "#0059bb",
+                    "on-tertiary-container": "#3f475c",
+                    "on-surface": "#0b1c30",
+                    "surface": "#f8f9ff",
+                    "surface-bright": "#f8f9ff",
+                    "inverse-on-surface": "#eaf1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "xs": "4px",
+                    "xl": "64px",
+                    "md": "24px",
+                    "container-max": "1200px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "h3": [
+                            "Manrope"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "h1": [
+                            "Manrope"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "h2": [
+                            "Manrope"
+                    ]
+            },
+            "fontSize": {
+                    "h3": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h1": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h2": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col md:flex-row pb-20 md:pb-0">
+<!-- Web SideNav (Hidden on Mobile) -->
+<aside class="hidden md:flex flex-col h-screen w-80 rounded-r-xl divide-y divide-surface-container shadow-[0px_4px_20px_rgba(15,23,42,0.05)] bg-surface-container-lowest text-primary py-6 shrink-0 sticky top-0">
+<div class="px-6 pb-6">
+<h1 class="text-xl font-black text-primary font-h2">Materia Medica</h1>
+</div>
+<nav class="flex-1 overflow-y-auto py-4">
+<ul class="space-y-2 px-4 font-h3 text-sm font-medium">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container-low transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined" data-icon="person_play">person_play</span>
+                        Anatomy
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-surface-container-low text-secondary font-bold border-l-4 border-secondary cursor-pointer hover:pl-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="coronavirus">coronavirus</span>
+                        Pathology
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container-low transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined" data-icon="medication">medication</span>
+                        Pharmacology
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container-low transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+                        Safety Protocols
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container-low transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined" data-icon="list_alt">list_alt</span>
+                        Index
+                    </a>
+</li>
+</ul>
+</nav>
+</aside>
+<div class="flex-1 flex flex-col w-full max-w-container-max mx-auto">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-4 h-16 w-full bg-surface-container-lowest text-primary font-h3 font-semibold docked full-width top-0 border-b border-surface-container flat no shadows sticky z-40">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-150 text-on-surface">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-on-surface font-h3 text-[20px]">Medical Education Guide</h1>
+</div>
+<div class="md:hidden">
+<!-- Placeholder for mobile menu or other actions if needed, keeping it empty for now to match structure -->
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 p-4 md:p-gutter space-y-xl overflow-x-hidden">
+<!-- Page Header -->
+<section class="space-y-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined" data-icon="coronavirus">coronavirus</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Pathology Module</span>
+</div>
+<h2 class="font-h1 text-h1 text-on-background">Common Conditions</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                    An evidence-based index of prevalent acute conditions, featuring diagnostic criteria, symptom analysis, and clinical home care protocols.
+                </p>
+</section>
+<!-- Bento Grid Layout for Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Main Feature Card: Influenza -->
+<article class="md:col-span-8 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 overflow-hidden flex flex-col">
+<div class="relative h-64 w-full bg-surface-container-high overflow-hidden">
+<img alt="Medical professional explaining virus structure." class="object-cover w-full h-full opacity-90 mix-blend-multiply" data-alt="A modern, high-key lighting photograph of a doctor in a pristine white coat explaining a 3D model of a virus. The setting is a clean, bright, contemporary medical office with subtle blue and green accents in the background. The mood is educational, professional, and reassuring, perfectly suited for a modern medical education platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxce6CaWwJwaCaa4L4S9-7S55Bwz2IwzAVYwqwERvP-_kThE5ARTn8q4bXLaxkahXXp31OVjxYxgHxlzm_9Jgnek9gtVQts69zLC4Pf5M16gRsQ3mkSWGzGjr_SwapMRrHLoQ8tvPUPpn3UR_J3vH6SzFJvjso_cxSvYIgiYHQjMJEgIuHOqrf2_pNVMe_5ebAKytpaSkYPPwewap_wWcMUTuHXKQxxznnmIuYalOOnSP96hOQL0r6gmsHq5wwWQwy62JbRV-bxLs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent p-6 flex flex-col justify-end">
+<div class="flex gap-2 mb-3">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full font-label-caps text-label-caps border border-primary-container/30 backdrop-blur-sm">Viral Infection</span>
+<span class="bg-surface-container-lowest/20 text-on-tertiary px-3 py-1 rounded-full font-label-caps text-label-caps backdrop-blur-sm">High Prevalence</span>
+</div>
+<h3 class="font-h2 text-h2 text-on-tertiary">Influenza (The Flu)</h3>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            A highly contagious respiratory illness caused by influenza viruses. It can cause mild to severe illness, and at times can lead to death.
+                        </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+<div>
+<h4 class="font-h3 text-[18px] text-on-background flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="thermometer">thermometer</span>
+                                    Symptom Analysis
+                                </h4>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Sudden onset of fever/chills
+                                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Myalgia (muscle/body aches)
+                                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Significant fatigue &amp; weakness
+                                    </li>
+</ul>
+</div>
+<div>
+<h4 class="font-h3 text-[18px] text-on-background flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary" data-icon="medical_services">medical_services</span>
+                                    Evidence-Based Care
+                                </h4>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Antiviral therapy (if &lt; 48hrs)
+                                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Antipyretics for fever control
+                                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-sm mt-1" data-icon="check_circle">check_circle</span>
+                                        Aggressive oral hydration
+                                    </li>
+</ul>
+</div>
+</div>
+<div class="mt-auto pt-4 border-t border-surface-container flex items-center justify-between">
+<button class="flex items-center gap-2 text-secondary font-h3 text-[16px] hover:text-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+                                Watch Home Care Video
+                            </button>
+<button class="bg-surface-container-low text-secondary px-4 py-2 rounded-lg font-h3 text-[14px] hover:bg-surface-container transition-colors">
+                                View Full Protocol
+                            </button>
+</div>
+</div>
+</article>
+<!-- Secondary Cards Stack -->
+<div class="md:col-span-4 flex flex-col gap-md">
+<!-- Common Cold -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 p-6 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-surface-container text-on-surface-variant p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="sick">sick</span>
+</div>
+<span class="bg-surface-container-low text-on-surface-variant px-2 py-1 rounded-md font-label-caps text-label-caps">Upper Respiratory</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-background mb-2">Common Cold</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">
+                            Gradual onset. Primarily rhinoviruses affecting the upper respiratory tract. Usually self-limiting.
+                        </p>
+<div class="mt-auto border-t border-surface-container pt-4">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mb-2">Key Differentiator</h4>
+<p class="font-body-md text-body-md text-on-background text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]" data-icon="info">info</span>
+                                Rarely causes significant fever.
+                            </p>
+</div>
+</article>
+<!-- Allergic Rhinitis -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 p-6 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="local_florist">local_florist</span>
+</div>
+<span class="bg-surface-container-low text-on-surface-variant px-2 py-1 rounded-md font-label-caps text-label-caps">Immunological</span>
+</div>
+<h3 class="font-h3 text-[20px] text-on-background mb-2">Allergic Rhinitis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">
+                            IgE-mediated inflammation of nasal mucosa following allergen exposure.
+                        </p>
+<div class="mt-auto border-t border-surface-container pt-4">
+<button class="w-full bg-secondary text-on-secondary px-4 py-2 rounded-lg font-h3 text-[14px] hover:bg-secondary-container transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="medication">medication</span>
+                                Treatment Pathways
+                            </button>
+</div>
+</article>
+</div>
+</div>
+<!-- Video Tutorials Section -->
+<section class="mt-xl">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-h2 text-[24px] text-on-background">Clinical Video Tutorials</h3>
+<a class="text-secondary font-h3 text-[14px] hover:underline" href="#">View Library</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-md">
+<!-- Video Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-3 bg-surface-container">
+<img loading="lazy" alt="Demonstrating proper use of an inhaler." class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="A close-up, brightly lit medical education photo showing a pair of hands demonstrating the correct usage of a metered-dose inhaler with a spacer. The background is a soft, out-of-focus clinical white. The image has a clean, professional, and instructional aesthetic suitable for a healthcare app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqgW1PQwRxBRpgkuydWV3EnWOtNJ8qYlLZu4p4rtdGGGHYYXJPKduCcmsrQWkmtaTSNyhVRUOvQ0HbEXGRY56Q93iWGEe6t-_a1uX4waiyM7h-qoj5HvUzJPEKzpqUBkVTdEdtBYr3p2i6yfm9MzBSoAJO5gEXIekapawl7CcjtVH7abM593CSJse6KSRB56QTiHIt3LnR_TzgCf2zivFUdwEKknAJ8jkhfhXoJn_UOCUuApLvcthqBBDtjlxzowlBfb9Qi9ytCEo"/>
+<div class="absolute inset-0 bg-inverse-surface/30 flex items-center justify-center group-hover:bg-inverse-surface/20 transition-colors">
+<div class="bg-surface-container-lowest/90 rounded-full p-2 text-primary shadow-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-[32px] block" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-inverse-surface/80 text-on-tertiary px-2 py-1 rounded text-xs font-label-caps">04:15</div>
+</div>
+<h4 class="font-h3 text-[16px] text-on-background group-hover:text-secondary transition-colors line-clamp-1">Proper Inhaler Technique</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Asthma Management</p>
+</div>
+<!-- Video Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-3 bg-surface-container">
+<img loading="lazy" alt="Checking temperature with a digital thermometer." class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="A modern, high-quality image focusing on a digital thermometer displaying a normal reading, held by a person in a calm, home environment. The lighting is soft and natural, creating a soothing and trustworthy atmosphere. The color palette emphasizes clean whites and subtle skin tones, aligning with a professional medical style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFGNp8T41TqFpDpM8V267V7u4vIQLfapT2Ijzgzcvfqx9y2kIgUKdff_c4yHPfxer5QGiYFr6k_dFfCwhNtCkmaRWqfZTdDWh5pq19dxREGM13k2M_TbqcNuCKTFikOYBP2r47Rb3bEQe8yHbkxHh6PebwHtTuoNEPX0ECuIBlw29-gsdgMZmcllSCrP2fzcRt5UMVrRXM-FMp_TwwcUH6wOO3S1HdOMsoGTnLdQPrBe4K8LhypNzgiGcjBxmx0vmQSkiJAJxFZjA"/>
+<div class="absolute inset-0 bg-inverse-surface/30 flex items-center justify-center group-hover:bg-inverse-surface/20 transition-colors">
+<div class="bg-surface-container-lowest/90 rounded-full p-2 text-primary shadow-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-[32px] block" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-inverse-surface/80 text-on-tertiary px-2 py-1 rounded text-xs font-label-caps">02:30</div>
+</div>
+<h4 class="font-h3 text-[16px] text-on-background group-hover:text-secondary transition-colors line-clamp-1">Fever Management at Home</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Pediatric Care</p>
+</div>
+<!-- Video Card 3 -->
+<div class="group cursor-pointer hidden md:block">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-3 bg-surface-container">
+<img loading="lazy" alt="Preparing a saline nasal rinse." class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="A crisp, instructional photograph showing the preparation of a saline nasal rinse. The composition features a clear sinus rinse bottle and a saline packet on a pristine white medical tray. The lighting is bright and even, highlighting the cleanliness of the items. The visual aesthetic is clinical, organized, and educational." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnX_OpWuu3IsNYObDQcuxt9JYQ2KIigY27wFHan1yBfkO3ZKGw4I0G98J07iYtCYxjby8-9wELkKkV8xizFEm7eOAim11w2bmyZkQxjnn5TpzJWL9oYhXcmizIryhBnphfH2-XOCYo6_PjFGbNkK0v3suSlOqKIDZ_pRZggxY1XVvHc8R3wHrv7N1nzainfBii0m7JlEf0I6EgzUvY5BztdNGm85xIflZFRVWvWLSwY8NsfVdl_pe47dzmvQgdZnRjdH4zWseHLhI"/>
+<div class="absolute inset-0 bg-inverse-surface/30 flex items-center justify-center group-hover:bg-inverse-surface/20 transition-colors">
+<div class="bg-surface-container-lowest/90 rounded-full p-2 text-primary shadow-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-[32px] block" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-inverse-surface/80 text-on-tertiary px-2 py-1 rounded text-xs font-label-caps">03:45</div>
+</div>
+<h4 class="font-h3 text-[16px] text-on-background group-hover:text-secondary transition-colors line-clamp-1">Saline Irrigation Guide</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Sinus Care</p>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Mobile Bottom Navigation (Hidden on Web) -->
+<nav class="md:hidden bg-surface-container-lowest text-primary font-body-md text-[12px] font-medium docked full-width bottom-0 rounded-t-lg border-t border-surface-container shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:opacity-70 transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="menu_book">menu_book</span>
+<span>Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary bg-surface-container rounded-xl px-3 py-1 active:opacity-70 transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="clinical_notes" data-weight="fill" style="font-variation-settings: 'FILL' 1;">clinical_notes</span>
+<span class="font-bold">Index</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:opacity-70 transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="bookmark">bookmark</span>
+<span>Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:opacity-70 transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

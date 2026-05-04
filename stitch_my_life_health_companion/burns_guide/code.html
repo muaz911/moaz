@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detailed First Aid Guidance: Burns</title>
+<!-- Resource Hints for Performance -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.tailwindcss.com">
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<!-- Consolidated Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#005224",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#131b2e",
+                    "primary": "#006d32",
+                    "surface-tint": "#006d32",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#fefcff",
+                    "on-primary-container": "#005324",
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#dae2fd",
+                    "surface-variant": "#d3e4fe",
+                    "secondary": "#0059bb",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#3f475c",
+                    "secondary-fixed": "#d8e2ff",
+                    "surface-container-high": "#dce9ff",
+                    "secondary-fixed-dim": "#adc7ff",
+                    "primary-fixed-dim": "#30e375",
+                    "tertiary-container": "#aeb5cf",
+                    "on-primary-fixed": "#00210b",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "on-surface": "#0b1c30",
+                    "outline": "#6c7b6c",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-background": "#0b1c30",
+                    "surface-bright": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#30e375",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#3c4a3d",
+                    "on-secondary-fixed": "#001a41",
+                    "primary-fixed": "#64ff92",
+                    "surface-dim": "#cbdbf5",
+                    "tertiary": "#565e74",
+                    "outline-variant": "#bbcbb9",
+                    "secondary-container": "#0070ea",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "inverse-surface": "#213145",
+                    "surface": "#f8f9ff",
+                    "primary-container": "#00d166",
+                    "on-secondary-fixed-variant": "#004493",
+                    "surface-container-low": "#eff4ff",
+                    "surface-container": "#e5eeff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "64px",
+                    "lg": "48px",
+                    "container-max": "1200px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "h1": ["Manrope"],
+                    "h2": ["Manrope"],
+                    "h3": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                    "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                    "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                    "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                    "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                    "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-xl antialiased">
+<!-- TopAppBar Container -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 h-16 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(15,23,42,0.02)] transition-colors">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-on-surface tracking-tight font-h2 text-h2" style="font-size: 20px;">First Aid Guide</h1>
+<button aria-label="Emergency Call" class="w-10 h-10 flex items-center justify-center text-primary hover:bg-surface-container rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 px-gutter max-w-container-max mx-auto">
+<!-- Emergency Banner -->
+<section class="bg-error-container rounded-xl p-md flex flex-col sm:flex-row gap-sm items-start mb-lg shadow-[0px_4px_20px_rgba(15,23,42,0.05)]">
+<div class="p-xs bg-error/10 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div>
+<h3 class="font-h3 text-h3 text-on-error-container mb-xs">Seek Immediate Medical Care If:</h3>
+<ul class="font-body-md text-body-md text-on-error-container/80 list-disc pl-5 space-y-1">
+<li>The burn is deep, covering hands, feet, face, groin, buttocks, or a major joint.</li>
+<li>The burn is caused by chemicals or electricity.</li>
+<li>The person has difficulty breathing or signs of shock.</li>
+</ul>
+</div>
+</section>
+<!-- Title Section -->
+<div class="mb-lg">
+<span class="font-label-caps text-label-caps text-primary uppercase mb-xs block">Injury Protocol</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-xs">Burns &amp; Scalds</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Prompt and correct action can significantly reduce tissue damage, prevent infection, and ease pain. Follow these immediate steps before classifying the severity.</p>
+</div>
+<!-- Immediate Actions Bento Grid -->
+<section class="mb-xl">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">Immediate Actions</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Do: Cool Water -->
+<div class="col-span-1 md:col-span-2 bg-primary-container rounded-xl p-md flex flex-col justify-between shadow-[0px_4px_20px_rgba(15,23,42,0.05)] relative overflow-hidden">
+<div class="relative z-10">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center mb-sm shadow-sm">
+<span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-primary-container mb-xs">Cool the Burn Immediately</h3>
+<p class="font-body-md text-body-md text-on-primary-container/90 max-w-md">Hold the burned area under cool (not cold) running water for 10 to 15 minutes, or until the pain subsides. If running water is unavailable, apply a cool, wet compress.</p>
+</div>
+</div>
+<!-- Don't: Ice -->
+<div class="col-span-1 bg-surface-container-lowest border border-error/20 rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] flex flex-col items-start">
+<div class="w-10 h-10 bg-error-container rounded-full flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">block</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">Do NOT Use Ice</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Applying ice directly to a burn can cause severe damage to the already compromised tissue, leading to frostbite.</p>
+</div>
+<!-- Do: Remove items -->
+<div class="col-span-1 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex gap-sm items-start">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<div>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface mb-xs">Remove Constrictions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Quickly remove rings or tight items from the burned area before it begins to swell.</p>
+</div>
+</div>
+<!-- Don't: Break blisters -->
+<div class="col-span-1 md:col-span-2 bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex gap-sm items-start">
+<span class="material-symbols-outlined text-error mt-1">warning</span>
+<div>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface mb-xs">Leave Blisters Intact</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Fluid-filled blisters protect against infection. If a blister breaks, gently clean the area with water and apply an antibiotic ointment if instructed by a professional.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Categorization: Degrees of Burns -->
+<section class="mb-xl">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">Burn Classifications</h2>
+<div class="space-y-md">
+<!-- 1st Degree -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 flex flex-col md:flex-row">
+<div class="md:w-1/3 bg-surface-variant h-48 md:h-auto relative">
+<img alt="First degree burn illustration" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="A clean, minimalist medical diagram in light mode illustrating a first-degree superficial burn on a human arm. The damaged epidermis is highlighted with a soft, distinct pink hue without any blistering. The background is a crisp white clinical setting to ensure high contrast and legibility. The overall aesthetic is professional, modern, and educational, utilizing the app's subtle green and blue tonal shifts for supplementary UI elements within the diagram." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXK4knyokuBe57f0VG8ZdgPcrUQCKoc-E8HEea7gR7gKyB-6Qrz91B7wspfh43r9wRNyuE7Q_0uW5TQyd8aLZPI5Sq9rvaX5lJ40Q41z5faqqFjwMk9eKAlU78HtQJBW_KNv8TY17S_w4Jw1gLIWcW7ZLV56ELOloE5-II5apYqAoYFZs6wgXjtARm0X0X5gS81cYbrHXwyBviApYlOLb_sV2VUvx0Inl-uWWvDL87CufyUagg1qHVNn7crrpUr6xVbXJwmtWySc4"/>
+</div>
+<div class="p-md md:w-2/3 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-xs">
+<span class="bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps px-2 py-1 rounded">Level 1</span>
+<h3 class="font-h3 text-h3 text-on-surface">First-Degree (Superficial)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">Affects only the outer layer of the skin (epidermis).</p>
+<ul class="font-body-md text-body-md text-on-surface list-disc pl-5 space-y-1">
+<li>Redness and mild inflammation.</li>
+<li>Painful to the touch.</li>
+<li>Skin may peel as it heals over 3-6 days.</li>
+</ul>
+</div>
+</div>
+<!-- 2nd Degree -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/20 flex flex-col md:flex-row-reverse">
+<div class="md:w-1/3 bg-secondary-container/10 h-48 md:h-auto relative">
+<img loading="lazy" alt="Second degree burn illustration" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="A highly detailed, professional medical rendering showing a second-degree partial-thickness burn. The artwork clearly displays damage penetrating the epidermis into the upper dermis, characterized by deep red, mottled skin and prominent fluid-filled blisters. The visual style remains clean and non-gory, tailored for a premium health application. Lighting is bright and ambient, set against a pristine white background with subtle slate-gray structural borders to separate the anatomical layers clearly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCkAe5WXJlikKdMbkgH-GateUuKqtTf5WGsehgILhkWdAIiM8cJBFI-wPN_sQf1IsWrr5LSwgqXpc2sWFuwnwRcb3EyxrRiZCHF68yKcHMgtjr54YrFWNyo_XhS7ACApNwbKJ6Cpk0wxqMvCUSgF9BOEBRdvS-OAx_LuQXylvUIG0FWJoMJePHG3IYb9Gi1DAldFOj4_voAmABQUBNlO2rZXow2-qsV9xfJqdzRbZ61fjgarQlPQF_UtbLdxntgH9dOOUzrrUVE8w"/>
+</div>
+<div class="p-md md:w-2/3 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-xs">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps px-2 py-1 rounded">Level 2</span>
+<h3 class="font-h3 text-h3 text-on-surface">Second-Degree (Partial Thickness)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">Affects the epidermis and the second layer of skin (dermis).</p>
+<ul class="font-body-md text-body-md text-on-surface list-disc pl-5 space-y-1">
+<li>Deep reddening and blotchy skin appearance.</li>
+<li>Formation of fluid-filled blisters.</li>
+<li>Severe pain and swelling.</li>
+</ul>
+</div>
+</div>
+<!-- 3rd Degree -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-error/30 flex flex-col md:flex-row">
+<div class="md:w-1/3 bg-error-container/20 h-48 md:h-auto relative">
+<img loading="lazy" alt="Third degree burn illustration" class="w-full h-full object-cover mix-blend-multiply opacity-70 grayscale" data-alt="A sophisticated, abstract clinical illustration representing a third-degree full-thickness burn. To maintain a safe and accessible aesthetic, the severe tissue damage is depicted stylistically rather than photorealistically, showing layers destroyed down to the subcutaneous tissue with leathery, white, and charred visual cues. The design uses a muted, serious color palette heavily relying on the app's neutral slate tones and subtle warning reds. The environment is a stark, clean clinical white to emphasize the medical context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANPDjIgXNSSWOUuk9RIXnE5fRe-67Ry7TSlTr5rFqQb8uKiOj1hV0fOLQ3Yq3L7KY5HNMWCgsytQSWJAntVN_rqVLS-gmm1rBjiDXLEkXXS_7_GOddLGrDglL86lNEEy-zFB_4CVtBUyhsSc1fYcDDDtKwblDFrEDuWLw3ziZOgabgdqNUCuoThY2Vm3Sbr6jgSKf9VvI2LPqmG-vKyKqwPZdzGP_oRnVTNCsAjKBeOnjyH-wB7_jUFqSZfWj1x0ifmEXj9bx3z8E"/>
+</div>
+<div class="p-md md:w-2/3 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-xs">
+<span class="bg-error-container text-on-error-container font-label-caps text-label-caps px-2 py-1 rounded">Critical</span>
+<h3 class="font-h3 text-h3 text-on-surface">Third-Degree (Full Thickness)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">Destroys both layers of skin and may affect underlying tissues.</p>
+<ul class="font-body-md text-body-md text-on-surface list-disc pl-5 space-y-1">
+<li>Skin appears white, leathery, or charred dark brown.</li>
+<li>May be relatively painless initially due to nerve destruction.</li>
+<li class="font-semibold text-error">Requires immediate emergency medical attention (Call 911).</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Video Tutorial: Dressing -->
+<section class="mb-xl">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">Proper Dressing Technique</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Once a minor burn is cooled, applying a sterile dressing protects it from friction and infection.</p>
+<div class="relative w-full aspect-video bg-surface-container-highest rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 group cursor-pointer">
+<img loading="lazy" alt="Video thumbnail showing bandaging" class="w-full h-full object-cover opacity-90 transition-opacity group-hover:opacity-100" data-alt="A high-quality, bright photograph serving as a video thumbnail. It shows the close-up hands of a healthcare professional wearing soft blue medical gloves, carefully applying a clean, white sterile gauze pad to a patient's forearm. The lighting is soft, even, and highly diffused, creating a calm, trustworthy clinical atmosphere. The background is a smooth, out-of-focus light gray, ensuring the central action of first aid treatment is the absolute focal point. The aesthetic perfectly matches a premium, modern health application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjIfSLTsFFdH3AuwK0vBVa7BlY7KFmXIqlQgsJkkJu1BoKHx7l7xGNFRcS2BZB_siB6Ot8F90e-O-azmLPpj_GYWJ__G10YSUCHY9ocuVUwKyqqgYx8gW5B8NPVcF65vpGbVjmpi_8oh9jaIykiyh6i-ei9K1oyPMLcS6PGKPTzpS7krr0I0Q1ZcPUwS-0o4GViXdJReGG5zlSfvVu2ODPYQ4qYgpQwWMBquHDtlD9--ea_YZAUXJmuNGbjUjMurFA7vrU22mX7Jw"/>
+<!-- Play Button Overlay -->
+<div class="absolute inset-0 flex items-center justify-center bg-on-surface/10 group-hover:bg-transparent transition-colors">
+<div class="w-16 h-16 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<!-- Duration Badge -->
+<div class="absolute bottom-4 right-4 bg-on-surface text-surface-container-lowest font-label-caps text-label-caps px-2 py-1 rounded">
+                    2:45
+                </div>
+</div>
+</section>
+</main>
+</body></html>

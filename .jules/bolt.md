@@ -1,0 +1,3 @@
+## 2025-05-15 - [Resource Loading Optimization for Static HTML]
+**Learning:** In a static HTML architecture using multiple CDNs (Google Fonts, Tailwind), the primary bottleneck is often connection latency and redundant HTTP requests for assets. Consolidating font requests and adding `preconnect` hints for all third-party origins significantly reduces Time to Interactive (TTI) and total load time. Additionally, applying `loading="lazy"` to all but the first image prevents unnecessary bandwidth usage without regressing LCP.
+**Action:** Always audit `<head>` for redundant resource requests and missing resource hints. Use a script to apply these optimizations project-wide to ensure consistency.
