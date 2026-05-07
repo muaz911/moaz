@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add Reminder - My Life</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#004493",
+                        "secondary-container": "#0070ea",
+                        "surface-container-low": "#eff4ff",
+                        "on-primary-fixed": "#00210b",
+                        "surface-variant": "#d3e4fe",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "on-tertiary-fixed": "#131b2e",
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#005224",
+                        "on-error": "#ffffff",
+                        "primary": "#006d32",
+                        "on-secondary-fixed": "#001a41",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#006d32",
+                        "on-primary-container": "#005324",
+                        "inverse-surface": "#213145",
+                        "primary-container": "#00d166",
+                        "inverse-primary": "#30e375",
+                        "primary-fixed-dim": "#30e375",
+                        "on-secondary-container": "#fefcff",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#aeb5cf",
+                        "on-surface": "#0b1c30",
+                        "on-tertiary-container": "#3f475c",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-dim": "#cbdbf5",
+                        "secondary-fixed": "#d8e2ff",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#565e74",
+                        "on-background": "#0b1c30",
+                        "outline-variant": "#bbcbb9",
+                        "primary-fixed": "#64ff92",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#3c4a3d",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#eaf1ff",
+                        "background": "#f8f9ff",
+                        "surface-container-high": "#dce9ff",
+                        "surface-container": "#e5eeff",
+                        "outline": "#6c7b6c",
+                        "secondary": "#0059bb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "base": "8px",
+                        "container-max": "1200px",
+                        "gutter": "24px",
+                        "lg": "48px",
+                        "xl": "64px",
+                        "sm": "12px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        [data-weight="fill"] .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen relative overflow-hidden">
+<!-- Blurred Background (Simulated Dashboard) -->
+<div aria-hidden="true" class="absolute inset-0 z-0 bg-surface blur-md opacity-80 pointer-events-none p-4">
+<header class="flex justify-between items-center w-full px-4 h-16 bg-white border-b border-slate-100 shadow-sm text-primary mb-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">monitor_heart</span>
+<span class="text-xl font-extrabold tracking-tight">My Life</span>
+</div>
+</header>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white rounded-[16px] shadow-[0_4px_20px_rgba(15,23,42,0.05)] h-32"></div>
+<div class="bg-white rounded-[16px] shadow-[0_4px_20px_rgba(15,23,42,0.05)] h-32"></div>
+<div class="col-span-2 bg-white rounded-[16px] shadow-[0_4px_20px_rgba(15,23,42,0.05)] h-48"></div>
+</div>
+</div>
+<!-- Modal Overlay -->
+<div class="absolute inset-0 z-50 flex items-center justify-center p-4 bg-on-background/20 backdrop-blur-sm">
+<!-- Modal Container -->
+<div class="bg-white w-full max-w-md rounded-[16px] shadow-[0_10px_30px_rgba(15,23,42,0.1)] border border-on-background/10 overflow-hidden flex flex-col max-h-[795px]">
+<!-- Modal Header -->
+<div class="flex items-center justify-between p-md border-b border-outline-variant/30">
+<h2 class="font-h3 text-h3 text-on-surface">Add New Reminder</h2>
+<button aria-label="Close" class="text-tertiary hover:text-on-surface transition-colors p-2 rounded-full hover:bg-surface-variant/50">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Modal Content (Scrollable) -->
+<div class="p-md overflow-y-auto flex-1 flex flex-col gap-6">
+<!-- Segment Control (Medication vs Appointment) -->
+<div class="bg-surface-variant/50 p-1 rounded-lg flex w-full">
+<button class="flex-1 py-2 text-center rounded-md bg-white shadow-sm font-label-caps text-label-caps text-on-surface transition-all">
+                        Medication
+                    </button>
+<button class="flex-1 py-2 text-center rounded-md font-label-caps text-label-caps text-tertiary hover:text-on-surface transition-all">
+                        Appointment
+                    </button>
+</div>
+<!-- Input Group: Medication Focus -->
+<div class="flex flex-col gap-5">
+<!-- Medicine Name -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant" for="med-name">Medicine Name</label>
+<input class="w-full rounded-lg border border-outline/20 px-3 py-2 text-body-md font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container bg-surface-container-lowest outline-none transition-all placeholder:text-tertiary/50" id="med-name" placeholder="e.g. Amoxicillin" type="text"/>
+</div>
+<!-- Time -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant" for="med-time">Time</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-tertiary material-symbols-outlined text-[20px]" data-icon="schedule">schedule</span>
+<input class="w-full rounded-lg border border-outline/20 pl-10 pr-3 py-2 text-body-md font-body-md text-on-surface focus:border-secondary-container focus:ring-1 focus:ring-secondary-container bg-surface-container-lowest outline-none transition-all" id="med-time" type="time" value="08:00"/>
+</div>
+</div>
+<!-- Dosage Context (Radio Group as Chips) -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Instructions</label>
+<div class="flex flex-wrap gap-2">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="food-instruction" type="radio"/>
+<div class="px-3 py-1.5 rounded-full border border-outline/20 text-body-md font-body-md text-tertiary peer-checked:bg-primary-container/10 peer-checked:text-primary peer-checked:border-primary-container/30 transition-all">
+                                    With Food
+                                </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="food-instruction" type="radio"/>
+<div class="px-3 py-1.5 rounded-full border border-outline/20 text-body-md font-body-md text-tertiary peer-checked:bg-primary-container/10 peer-checked:text-primary peer-checked:border-primary-container/30 transition-all">
+                                    Before Food
+                                </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="food-instruction" type="radio"/>
+<div class="px-3 py-1.5 rounded-full border border-outline/20 text-body-md font-body-md text-tertiary peer-checked:bg-primary-container/10 peer-checked:text-primary peer-checked:border-primary-container/30 transition-all">
+                                    After Food
+                                </div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer / Action -->
+<div class="p-md border-t border-outline-variant/30 bg-surface-bright">
+<button class="w-full bg-primary-container text-on-primary-fixed hover:bg-primary transition-colors py-3 px-4 rounded-lg font-body-lg text-body-lg flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined" data-icon="add_task">add_task</span>
+                    Add Reminder
+                </button>
+</div>
+</div>
+</div>
+</body></html>
