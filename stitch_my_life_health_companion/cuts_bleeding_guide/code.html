@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>First Aid Guide - Cuts and Bleeding Control</title>
+<!-- ⚡ Bolt: Consolidated font requests and added preconnect hints to reduce font-related requests from 4 to 1. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.tailwindcss.com">
+<link href="https://fonts.googleapis.com/css2?family=https://fonts.googleapis.com&family=Inter:wght@400;600&family=Manrope:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+<!-- Google Fonts -->
+
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<!-- Material Symbols -->
+
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#005224",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#131b2e",
+                    "primary": "#006d32",
+                    "surface-tint": "#006d32",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#fefcff",
+                    "on-primary-container": "#005324",
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#dae2fd",
+                    "surface-variant": "#d3e4fe",
+                    "secondary": "#0059bb",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#3f475c",
+                    "secondary-fixed": "#d8e2ff",
+                    "surface-container-high": "#dce9ff",
+                    "secondary-fixed-dim": "#adc7ff",
+                    "primary-fixed-dim": "#30e375",
+                    "tertiary-container": "#aeb5cf",
+                    "on-primary-fixed": "#00210b",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "on-surface": "#0b1c30",
+                    "outline": "#6c7b6c",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-background": "#0b1c30",
+                    "surface-bright": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#30e375",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#3c4a3d",
+                    "on-secondary-fixed": "#001a41",
+                    "primary-fixed": "#64ff92",
+                    "surface-dim": "#cbdbf5",
+                    "tertiary": "#565e74",
+                    "outline-variant": "#bbcbb9",
+                    "secondary-container": "#0070ea",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "inverse-surface": "#213145",
+                    "surface": "#f8f9ff",
+                    "primary-container": "#00d166",
+                    "on-secondary-fixed-variant": "#004493",
+                    "surface-container-low": "#eff4ff",
+                    "surface-container": "#e5eeff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "64px",
+                    "lg": "48px",
+                    "container-max": "1200px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "h1": [
+                            "Manrope"
+                    ],
+                    "h2": [
+                            "Manrope"
+                    ],
+                    "h3": [
+                            "Manrope"
+                    ]
+            },
+            "fontSize": {
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h1": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "h2": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "h3": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        /* Ambient Depth for Cards Level 1 */
+        .shadow-level-1 {
+            box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar Shell Component (Executing JSON Styles) -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 h-16 bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 transition-transform duration-150 p-2 flex items-center justify-center text-emerald-500 dark:text-emerald-400">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] antialiased text-lg font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">First Aid Guide</h1>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 transition-transform duration-150 p-2 flex items-center justify-center text-emerald-500 dark:text-emerald-400">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">call</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<!-- Note: BottomNavBar is suppressed as this is a task-focused sub-page with a 'Back' action -->
+<main class="pt-[100px] pb-xl max-w-container-max mx-auto px-4 md:px-lg">
+<!-- Hero Section -->
+<div class="mb-lg">
+<span class="font-label-caps text-label-caps text-primary uppercase mb-xs block tracking-widest">Emergency Protocol</span>
+<h2 class="font-h1 text-h1 text-on-surface mb-sm">Cuts and Bleeding Control</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Immediate action is required to minimize blood loss and prevent infection. Follow these steps calmly and precisely.
+            </p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Primary Action Card (Span 8) -->
+<div class="col-span-1 md:col-span-8 bg-surface-container-lowest rounded-xl p-md shadow-level-1 border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+</div>
+<h3 class="font-h2 text-h2 text-on-surface">Stop the Bleeding</h3>
+</div>
+<div class="space-y-sm">
+<div class="flex items-start gap-md bg-surface p-sm rounded-lg">
+<span class="font-h3 text-h3 text-primary mt-xs">01</span>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold">Apply Direct Pressure</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Press firmly against the wound with a clean cloth, sterile dressing, or your hand if nothing else is available. Maintain continuous pressure for at least 5 minutes without peeking.</p>
+</div>
+</div>
+<div class="flex items-start gap-md bg-surface p-sm rounded-lg">
+<span class="font-h3 text-h3 text-primary mt-xs">02</span>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold">Elevate the Injury</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">If the injury is on a limb and it does not cause further pain, raise the wounded area above the level of the heart to reduce blood flow to the area.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Action Card (Span 4) -->
+<div class="col-span-1 md:col-span-4 bg-surface-container rounded-xl p-md shadow-level-1 border border-outline-variant/20">
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface">Cleaning</h3>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="bg-surface-container-lowest p-sm rounded-lg">
+<p class="font-body-md text-body-md text-on-surface-variant">Once bleeding is controlled, gently rinse the wound with clear, cool water to remove debris. Avoid harsh chemicals like iodine or hydrogen peroxide as they can damage tissue.</p>
+</div>
+<div class="bg-surface-container-lowest p-sm rounded-lg flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline" style="font-variation-settings: 'FILL' 0;">sanitizer</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Wash hands before touching.</p>
+</div>
+</div>
+</div>
+<!-- Visual Instructions Sub-Grid (Span 12) -->
+<div class="col-span-1 md:col-span-12 grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Image Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-level-1 border border-outline-variant/20">
+<div class="h-48 bg-surface-dim relative w-full">
+<img alt="Proper Bandaging Technique" class="w-full h-full object-cover" data-alt="A close-up, high-resolution photograph demonstrating proper first aid bandaging technique on an arm. The image features a clean, sterile environment illuminated by soft, diffused, high-key lighting indicative of a modern clinical setting. The color palette emphasizes crisp whites, subtle slate grays, and accents of the primary green (#006d32) in the background elements, conveying a sense of precision, empathy, and professional healthcare. The focus is sharp on the neat wrapping of the white gauze bandage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzxY1lmqdSGTTQs0XWt45iAR4IfRVKEC6NIMI5jw6CQf-CQU-vEpADOCR6krIt9lXgo2uqljeuIWgN4iLvBKRTsUVicDvy7VqW8ZcaKGHejxU_ntqQRLhFjU5ykCaBnsBBdb-DFG1rCGJ6S91n6YB-OYMUDW6ftxdvezkdDM2RVPk5nDRF_FhCHjy18pPM-XE3qqLsIbAc2CZMRwFiAPRvzxCfK6te2sPy4idiTaIK6fKdsFO8n1G_BBmFmFNKKtjgwsuD1bJFveQ"/>
+</div>
+<div class="p-sm">
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold mb-xs">Proper Wrapping</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Wrap the bandage snugly but not so tight that it cuts off circulation. Ensure the pad covers the entire wound.</p>
+</div>
+</div>
+<!-- Video Placeholder Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-level-1 border border-outline-variant/20 relative group cursor-pointer">
+<div class="absolute inset-0 bg-inverse-surface/40 z-10 flex items-center justify-center group-hover:bg-inverse-surface/50 transition-colors">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="h-48 bg-surface-dim relative w-full">
+<img alt="Video Tutorial Placeholder" class="w-full h-full object-cover filter brightness-75" data-alt="A static wide shot representing a video thumbnail for a first aid tutorial. The scene shows a professional medical instructor in a well-lit, minimalist room with white walls and subtle light wood textures. The instructor is demonstrating a firm hand pressure technique on a medical dummy. The lighting is bright and even, casting no harsh shadows, aligning perfectly with a clean, corporate healthcare aesthetic. Subtle blue and green geometric overlays frame the shot, reinforcing the digital interface feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtjdOE8CMgXXJ-rihx-zL1AKNfWfzEDvvcDZJw8PZsAK-pubAxbFKrTE9WCYZskC_9ULH2d_vuRH8k2eSRjU0yNyGhfLm40839CsfHQqe_lyBXgyJIbfqiqdH-XcruTUIc5-diA0DZoKV8Wp1Q1YWfh_7-oQLbYo_gTMteJeE8ocLVNjQ_3i3Enq9ifJ-_UC3-0U23p3zyJgMS4ro_V4CCZMmxDDJZ3qJJ2gu3gsmuFbWM8_sn7R7fchnPTfmORu1e86MWaIAyB7I"/>
+</div>
+<div class="p-sm absolute bottom-0 left-0 w-full bg-gradient-to-t from-inverse-surface/80 to-transparent z-20">
+<h4 class="font-body-lg text-body-lg text-surface-container-lowest font-semibold">Video Tutorial</h4>
+<p class="font-body-md text-body-md text-surface-container-lowest/80">Step-by-step visual guide (2:15)</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
