@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Body Pain Map</title>
+<!-- ⚡ Bolt: Consolidated font requests and added preconnect hints to reduce font-related requests from 3 to 1. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.tailwindcss.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;900&family=Inter:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#565e74",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed": "#001a41",
+                      "secondary-fixed": "#d8e2ff",
+                      "outline-variant": "#bbcbb9",
+                      "secondary-fixed-dim": "#adc7ff",
+                      "secondary-container": "#0070ea",
+                      "on-secondary-fixed-variant": "#004493",
+                      "background": "#f8f9ff",
+                      "surface-container": "#e5eeff",
+                      "primary-fixed-dim": "#30e375",
+                      "on-tertiary-fixed": "#131b2e",
+                      "on-primary-fixed": "#00210b",
+                      "tertiary-fixed": "#dae2fd",
+                      "surface-tint": "#006d32",
+                      "on-tertiary-fixed-variant": "#3f465c",
+                      "primary-container": "#00d166",
+                      "surface-variant": "#d3e4fe",
+                      "surface-container-low": "#eff4ff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#d3e4fe",
+                      "primary": "#006d32",
+                      "on-surface-variant": "#3c4a3d",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#aeb5cf",
+                      "on-primary-fixed-variant": "#005224",
+                      "primary-fixed": "#64ff92",
+                      "outline": "#6c7b6c",
+                      "on-primary-container": "#005324",
+                      "inverse-primary": "#30e375",
+                      "on-secondary-container": "#fefcff",
+                      "tertiary-fixed-dim": "#bec6e0",
+                      "inverse-surface": "#213145",
+                      "on-background": "#0b1c30",
+                      "on-error-container": "#93000a",
+                      "on-secondary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "surface-dim": "#cbdbf5",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "error": "#ba1a1a",
+                      "secondary": "#0059bb",
+                      "on-tertiary-container": "#3f475c",
+                      "on-surface": "#0b1c30",
+                      "surface": "#f8f9ff",
+                      "surface-bright": "#f8f9ff",
+                      "inverse-on-surface": "#eaf1ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "48px",
+                      "xs": "4px",
+                      "xl": "64px",
+                      "md": "24px",
+                      "container-max": "1200px",
+                      "sm": "12px",
+                      "gutter": "24px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "h3": ["Manrope"],
+                      "body-md": ["Inter"],
+                      "h1": ["Manrope"],
+                      "label-caps": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "h2": ["Manrope"]
+              },
+              "fontSize": {
+                      "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                      "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased flex h-screen overflow-hidden">
+<!-- NavigationDrawer (Desktop) -->
+<aside class="hidden md:flex flex-col h-full w-80 rounded-r-2xl bg-white text-[#00D166] font-['Manrope'] text-sm font-medium divide-y divide-slate-100 shadow-2xl flex-shrink-0 z-20">
+<div class="py-6 px-6">
+<h2 class="text-xl font-black text-[#00D166]">Materia Medica</h2>
+</div>
+<div class="flex flex-col h-full py-6 space-y-2 px-4 overflow-y-auto">
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg bg-slate-50 text-[#007BFF] font-bold border-l-4 border-[#007BFF] cursor-pointer hover:pl-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">person_play</span>
+<span>Anatomy</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-50 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined">coronavirus</span>
+<span>Pathology</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-50 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined">medication</span>
+<span>Pharmacology</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-50 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span>Safety Protocols</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-50 hover:pl-2 transition-all duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined">list_alt</span>
+<span>Index</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full overflow-y-auto relative">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-10 flex items-center justify-between px-4 h-16 w-full bg-[#F8FAFC] border-b border-slate-200 font-['Manrope'] font-semibold text-slate-900">
+<div class="flex items-center space-x-4">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 transition-colors active:scale-95 duration-150 text-[#00D166]">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-slate-900">Medical Education Guide</h1>
+</div>
+<div></div>
+</header>
+<!-- Page Canvas -->
+<div class="p-md md:p-lg lg:p-xl max-w-container-max mx-auto w-full space-y-xl pb-32 md:pb-xl">
+<!-- Page Header -->
+<section class="space-y-sm">
+<h2 class="font-h1 text-h1 text-on-background">Body Pain Map</h2>
+<p class="font-body-lg text-body-lg text-tertiary max-w-3xl">Select a physiological region below to explore musculoskeletal interactions, localized pathologies, and evidence-based relief strategies.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md auto-rows-min">
+<!-- Hero Anatomy Guide (Spans 8 cols on desktop) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 overflow-hidden relative group h-[400px] md:h-[500px]">
+<img alt="Human body anatomy" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A highly detailed, clinically accurate 3D render of the human musculoskeletal system displayed on a modern interactive medical screen. The human figure is shown in anterior view, illuminated by cool, crisp, clinical white lighting indicative of a high-end corporate medical UI. The background is a pristine, minimalist sterile white environment, emphasizing clarity and precision. Subtle glowing cyan and primary green highlights indicate various muscle groups and joints, reinforcing the light-mode, professional health aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaA2L7lfd73gpffeDjoi3meVInp_ubCmLm1ukccM4EXKHqIoR2Mmz218baIgg4FpwmSlf7i0QGUwEki3V9Z6KnXZY6aGs9Y-zqF2pUq_oNSrv1xGDqgiRQkL3PD08ipsC5gbDh2oOh4A15M2Mb6PQqBwj73rCJVHk7aX6m5Try8OyuGhxhdJxy8F9Ai_O9TsWqsMN8co4tIj4t6RjpoBHOBgmdYlIYSjhhgW3aKIKE_I2uKuzoMRijN857QeVnputrGOLz8sFCm2Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<!-- Interactive Hotspots Concept -->
+<button class="absolute top-[25%] left-[50%] -translate-x-1/2 w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-lg hover:scale-110 transition-transform ring-4 ring-primary-container/30">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+<button class="absolute top-[50%] left-[45%] -translate-x-1/2 w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-lg hover:scale-110 transition-transform ring-4 ring-secondary/30">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+<button class="absolute top-[75%] left-[50%] -translate-x-1/2 w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-lg hover:scale-110 transition-transform ring-4 ring-primary-container/30">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+<div class="absolute bottom-0 left-0 p-md w-full">
+<div class="inline-flex items-center space-x-2 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-full mb-2 border border-outline-variant/20">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-caps text-label-caps text-on-surface">Interactive</span>
+</div>
+<h3 class="font-h2 text-h2 text-on-tertiary drop-shadow-md">Musculoskeletal Framework</h3>
+</div>
+</div>
+<!-- Video Tutorial Card (Spans 4 cols on desktop) -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 overflow-hidden flex flex-col h-[400px] md:h-[500px]">
+<div class="relative flex-1 bg-surface-container-low">
+<img alt="Person stretching" class="absolute inset-0 w-full h-full object-cover" data-alt="A focused close-up shot of a physical therapist demonstrating a gentle neck stretch in a bright, modern, minimalist clinical wellness space. The room features expansive whitespace, large windows with natural daylight, and a calming, organized atmosphere. The therapist is dressed in professional, muted tones. The lighting is soft and flattering, avoiding harsh shadows, perfectly aligning with a corporate, empathetic medical brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtMoRHGp9TDRiH7068FzeG-vb8hHgqwzHZO_CBLlEZnGVISxcUZYZIZHz2HOFsJ17ZywAaW9jK6pikt8LvRc7KptHjdjB33v7Vf1Qjj-17xI-THuio_w5Jx33misio8iQdByCzYl3PGfxGv2NLIsjj3Y8V1Psy0RL8QkebbE0n6HjXwcyHo11u4v6LQeK28uo-7179fD7DCUD8H5R4dbfRFpJEkFx-5AJAITY1I3pl_HY3QRo73BtUloI7hRJot0QRDQ2TEf5IutY"/>
+<div class="absolute inset-0 bg-inverse-surface/30 flex items-center justify-center group cursor-pointer transition-colors hover:bg-inverse-surface/40">
+<div class="w-16 h-16 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-secondary group-hover:scale-105 transition-transform shadow-lg">
+<span class="material-symbols-outlined fill-icon text-[32px]">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="p-md bg-surface-container-lowest">
+<h4 class="font-h3 text-h3 text-on-surface mb-xs">Relief Modalities</h4>
+<p class="font-body-md text-body-md text-tertiary mb-md">Guided clinical stretches for immediate localized pressure reduction.</p>
+<button class="w-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            START MODULE
+                        </button>
+</div>
+</div>
+<!-- Zone Card: Neck (Spans 4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col justify-between hover:-translate-y-1 transition-transform cursor-pointer group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-error-container/50 flex items-center justify-center text-on-error-container mb-md">
+<span class="material-symbols-outlined">accessibility_new</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-surface mb-xs group-hover:text-secondary transition-colors">Cervical Spine (Neck)</h4>
+<p class="font-body-md text-body-md text-tertiary">Common indicators include tension headaches, reduced mobility, and myofascial tightness.</p>
+</div>
+<div class="mt-lg pt-sm border-t border-outline-variant/20 flex justify-between items-center text-secondary font-label-caps text-label-caps">
+<span>VIEW PATHOLOGY</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Zone Card: Lower Back (Spans 4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col justify-between hover:-translate-y-1 transition-transform cursor-pointer group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface-variant mb-md">
+<span class="material-symbols-outlined">airline_seat_recline_normal</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-surface mb-xs group-hover:text-secondary transition-colors">Lumbar Region</h4>
+<p class="font-body-md text-body-md text-tertiary">Associated with disc compression, sciatica symptoms, and postural fatigue.</p>
+</div>
+<div class="mt-lg pt-sm border-t border-outline-variant/20 flex justify-between items-center text-secondary font-label-caps text-label-caps">
+<span>VIEW PATHOLOGY</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Zone Card: Knees (Spans 4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 flex flex-col justify-between hover:-translate-y-1 transition-transform cursor-pointer group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed mb-md">
+<span class="material-symbols-outlined">directions_run</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-surface mb-xs group-hover:text-secondary transition-colors">Patellar Joint</h4>
+<p class="font-body-md text-body-md text-tertiary">Focus areas include ligament strain, cartilage degradation, and bursitis.</p>
+</div>
+<div class="mt-lg pt-sm border-t border-outline-variant/20 flex justify-between items-center text-secondary font-label-caps text-label-caps">
+<span>VIEW PATHOLOGY</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Clinical Reference Data Table (Spans 12 cols) -->
+<div class="col-span-1 md:col-span-12 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-outline-variant/30 overflow-hidden mt-md">
+<div class="px-md py-sm border-b border-outline-variant/20 bg-surface-container-low flex justify-between items-center">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant">CLINICAL REFERENCE INDEX</h4>
+<button class="text-tertiary hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+</div>
+<div class="divide-y divide-outline-variant/10">
+<div class="p-md flex flex-col md:flex-row md:items-center justify-between gap-md hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex flex-shrink-0 items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div>
+<h5 class="font-body-lg text-body-lg text-on-surface font-semibold mb-1">Cervicogenic Headache Protocol</h5>
+<p class="font-body-md text-body-md text-tertiary">Diagnostic criteria and conservative management pathways.</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded bg-surface-variant text-on-surface-variant font-label-caps text-label-caps flex-shrink-0 self-start md:self-auto">PDF DOC</span>
+</div>
+<div class="p-md flex flex-col md:flex-row md:items-center justify-between gap-md hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex flex-shrink-0 items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div>
+<h5 class="font-body-lg text-body-lg text-on-surface font-semibold mb-1">Lumbar Radiculopathy Mapping</h5>
+<p class="font-body-md text-body-md text-tertiary">Dermatome distributions and neurological testing guidelines.</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded bg-surface-variant text-on-surface-variant font-label-caps text-label-caps flex-shrink-0 self-start md:self-auto">PDF DOC</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-white border-t border-slate-100 shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] rounded-t-lg font-['Manrope'] text-[12px] font-medium">
+<a class="flex flex-col items-center justify-center text-[#007BFF] bg-blue-50/50 rounded-xl px-3 py-1 active:opacity-70 transition-all hover:text-[#00D166]" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span>Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 active:opacity-70 transition-all hover:text-[#00D166]" href="#">
+<span class="material-symbols-outlined">clinical_notes</span>
+<span>Index</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 active:opacity-70 transition-all hover:text-[#00D166]" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span>Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 active:opacity-70 transition-all hover:text-[#00D166]" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>
