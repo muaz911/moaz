@@ -1,0 +1,3 @@
+## 2025-05-15 - [Tailwind Play CDN to Static CSS Extraction]
+**Learning:** In environments without a build system (like this static HTML repo), the Tailwind Play CDN is a major performance bottleneck due to runtime JS execution and Cumulative Layout Shift (CLS). I discovered that using Playwright to load the page and extract the computed CSS from the injected `<style>` tags is a highly effective way to "compile" Tailwind into a static asset without modifying the project's infrastructure.
+**Action:** Use Playwright extraction as a standard procedure for optimizing Tailwind Play CDN usage in static-only repositories.

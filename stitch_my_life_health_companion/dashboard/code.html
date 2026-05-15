@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Life - Dashboard</title>
+<!-- ⚡ Bolt: Performance Optimizations
+     1. Consolidated 3 Google Font/Icon requests into 1 to reduce HTTP overhead.
+     2. Added preconnect hints to fonts.googleapis.com and fonts.gstatic.com to reduce DNS/TCP/TLS latency.
+     3. Replaced Tailwind Play CDN with static tailwind.css to eliminate runtime JS execution and Layout Shifts (CLS).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,100..700,0..1,0&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="tailwind.css">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#565e74",
+                        "tertiary-fixed": "#dae2fd",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-tertiary-container": "#3f475c",
+                        "surface-container": "#e5eeff",
+                        "surface-tint": "#006d32",
+                        "primary-container": "#00d166",
+                        "primary": "#006d32",
+                        "primary-fixed": "#64ff92",
+                        "secondary-container": "#0070ea",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#00210b",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#005324",
+                        "on-primary": "#ffffff",
+                        "on-background": "#0b1c30",
+                        "on-secondary-fixed-variant": "#004493",
+                        "outline-variant": "#bbcbb9",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "surface-dim": "#cbdbf5",
+                        "background": "#f8f9ff",
+                        "on-surface-variant": "#3c4a3d",
+                        "secondary": "#0059bb",
+                        "inverse-surface": "#213145",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "inverse-primary": "#30e375",
+                        "primary-fixed-dim": "#30e375",
+                        "surface-bright": "#f8f9ff",
+                        "on-secondary-fixed": "#001a41",
+                        "surface": "#f8f9ff",
+                        "outline": "#6c7b6c",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "surface-variant": "#d3e4fe",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary-fixed": "#131b2e",
+                        "surface-container-low": "#eff4ff",
+                        "on-surface": "#0b1c30",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-primary-fixed-variant": "#005224",
+                        "on-secondary-container": "#fefcff",
+                        "surface-container-high": "#dce9ff",
+                        "tertiary-container": "#aeb5cf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "base": "8px",
+                        "md": "24px",
+                        "xl": "64px",
+                        "sm": "12px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h3": ["Manrope"],
+                        "h1": ["Manrope"],
+                        "h2": ["Manrope"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
+                        "h1": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .shadow-level-1 {
+            box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pt-[80px] pb-[100px] md:pb-[24px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#F8FAFC] dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flat no shadows font-manrope antialiased tracking-tight"><div class="flex justify-between items-center px-4 h-16 w-full max-w-7xl mx-auto gap-1">
+<div class="text-xl font-black text-[#00D166] flex items-center gap-2" style="">
+<span class="material-symbols-outlined" data-icon="monitor_heart" style="">monitor_heart</span><div><span style='font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; letter-spacing: -0.4px;'>My Life</span></div></div>
+<div class="flex items-center gap-1">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style="">
+<span class="material-symbols-outlined" style="">notifications</span>
+</button>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full w-10 h-10 flex items-center justify-center text-on-surface-variant" style="">
+<span class="material-symbols-outlined" style="">settings</span>
+</button>
+<div class="w-px h-6 bg-slate-200 dark:bg-slate-800 mx-1"></div>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-150 ease-in-out p-2 rounded-full overflow-hidden w-10 h-10 bg-surface-variant flex items-center justify-center" style="">
+<span class="material-symbols-outlined text-on-surface-variant" style="">person</span>
+</button>
+</div>
+</div></header>
+<!-- Main Content -->
+<main class="max-w-[1200px] mx-auto px-gutter md:px-lg space-y-xl">
+<!-- Greeting -->
+<section class="mt-md">
+<h1 class="font-h1 text-h1 text-on-background" style="">Good morning, Moaz.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-xs" style="">Here is your health summary for today.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Health Snapshot Card (Spans 8 cols on desktop) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-md shadow-level-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-sm">
+<h2 class="font-h3 text-h3 text-on-surface" style="">Health Snapshot</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant bg-surface-container px-2 py-1 rounded-DEFAULT" style="">TODAY</span>
+</div>
+<div class="grid grid-cols-2 gap-sm mt-md">
+<div class="p-sm border border-outline-variant/20 rounded-lg flex flex-col gap-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1" style="">
+<span class="material-symbols-outlined text-base" data-icon="favorite" style="">favorite</span> Heart Rate
+                            </span>
+<div class="flex items-baseline gap-2">
+<span class="font-h2 text-h2 text-on-surface" style="">72</span>
+<span class="font-body-md text-body-md text-on-surface-variant" style="">bpm</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary" style="">Normal Range</span>
+</div>
+<div class="p-sm border border-outline-variant/20 rounded-lg flex flex-col gap-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1" style="">
+<span class="material-symbols-outlined text-base" data-icon="blood_pressure" style="">blood_pressure</span> Blood Pressure
+                            </span>
+<div class="flex items-baseline gap-2">
+<span class="font-h2 text-h2 text-on-surface" style="">118/76</span>
+<span class="font-body-md text-body-md text-on-surface-variant" style=""><br/></span>
+</div>
+<span class="font-label-caps text-label-caps text-primary" style="">Normal Range</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions (Spans 4 cols on desktop) -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-md shadow-level-1">
+<h2 class="font-h3 text-h3 text-on-surface mb-md" style="">Quick Actions</h2>
+<div class="grid grid-cols-2 gap-sm">
+<button class="flex flex-col items-center justify-center p-sm bg-surface-container-low hover:bg-surface-container rounded-lg transition-colors text-on-surface group" style="">
+<span class="material-symbols-outlined text-secondary-container mb-xs group-hover:scale-110 transition-transform" data-icon="monitor_heart" style="">monitor_heart</span>
+<span class="font-label-caps text-label-caps" style="">Log BP</span>
+</button>
+<button class="flex flex-col items-center justify-center p-sm bg-surface-container-low hover:bg-surface-container rounded-lg transition-colors text-on-surface group" style="">
+<span class="material-symbols-outlined text-secondary-container mb-xs group-hover:scale-110 transition-transform" data-icon="water_drop" style="">water_drop</span>
+<span class="font-label-caps text-label-caps" style="">Log Glucose</span>
+</button>
+<button class="flex flex-col items-center justify-center p-sm bg-surface-container-low hover:bg-surface-container rounded-lg transition-colors text-on-surface group" style="">
+<span class="material-symbols-outlined text-secondary-container mb-xs group-hover:scale-110 transition-transform" data-icon="scale" style="">scale</span>
+<span class="font-label-caps text-label-caps" style="">Log Weight</span>
+</button>
+<button class="flex flex-col items-center justify-center p-sm bg-surface-container-low hover:bg-surface-container rounded-lg transition-colors text-on-surface group" style="">
+<span class="material-symbols-outlined text-secondary-container mb-xs group-hover:scale-110 transition-transform" data-icon="stethoscope" style="">stethoscope</span>
+<span class="font-label-caps text-label-caps" style="">Add Symptom</span>
+</button>
+</div>
+</div>
+<!-- Health Trend Preview (Spans 7 cols on desktop) -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-md shadow-level-1">
+<h2 class="font-h3 text-h3 text-on-surface mb-sm" style="">Health Trend</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md" style="">Blood Pressure - Last 7 Days</p>
+<!-- Simulated Chart Area -->
+<div class="h-40 w-full relative border-l border-b border-outline-variant/20 flex items-end px-2 pb-2 gap-2">
+<!-- Chart lines/bars simulation -->
+<div class="w-full flex justify-between items-end h-full pt-4">
+<div class="w-2 bg-secondary-container h-[40%] rounded-t-sm"></div>
+<div class="w-2 bg-secondary-container h-[45%] rounded-t-sm"></div>
+<div class="w-2 bg-secondary-container h-[35%] rounded-t-sm"></div>
+<div class="w-2 bg-secondary-container h-[50%] rounded-t-sm"></div>
+<div class="w-2 bg-secondary-container h-[60%] rounded-t-sm"></div>
+<div class="w-2 bg-secondary-container h-[55%] rounded-t-sm"></div>
+<div class="w-2 bg-primary-container h-[45%] rounded-t-sm"></div>
+</div>
+</div>
+<div class="flex justify-between mt-xs font-label-caps text-label-caps text-on-surface-variant px-2">
+<span class="" style="">Mon</span><span class="" style="">Tue</span><span class="" style="">Wed</span><span class="" style="">Thu</span><span class="" style="">Fri</span><span class="" style="">Sat</span><span class="" style="">Sun</span>
+</div>
+</div>
+<!-- Upcoming Reminders (Spans 5 cols on desktop) -->
+<div class="md:col-span-5 bg-surface-container-lowest rounded-xl p-md shadow-level-1">
+<div class="flex items-center justify-between mb-md">
+<h2 class="font-h3 text-h3 text-on-surface" style="">Upcoming Reminders</h2>
+<button class="text-secondary font-label-caps text-label-caps hover:underline" style="">VIEW ALL</button>
+</div>
+<ul class="space-y-sm">
+<li class="flex items-center gap-sm p-sm bg-surface rounded-lg border border-outline-variant/10" style="">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-secondary-container">
+<span class="material-symbols-outlined" data-icon="medication" style="">medication</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-on-surface leading-tight" style="">Lisinopril</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm" style="">10mg - With food</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-on-surface block" style="">8:00 AM</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="">Today</span>
+</div>
+</li>
+<li class="flex items-center gap-sm p-sm bg-surface rounded-lg border border-outline-variant/10" style="">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-secondary-container">
+<span class="material-symbols-outlined" data-icon="calendar_month" style="">calendar_month</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-on-surface leading-tight" style="">Dr. Smith Follow-up</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm" style="">Cardiology Clinic</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-on-surface block" style="">2:30 PM</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="">Tomorrow</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<!-- Floating Action Button for Adding Log -->
+<button class="fixed bottom-[88px] md:bottom-lg right-6 bg-secondary-container text-on-secondary-container w-14 h-14 rounded-full shadow-[0px_10px_30px_rgba(15,23,42,0.1)] flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-40 border border-inverse-surface/10" style="">
+<span class="material-symbols-outlined text-[28px]" style="">add</span>
+</button><nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 pb-safe px-2 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] z-50 font-manrope text-xs font-medium tap-highlight-transparent active:opacity-80 transition-all hover:bg-emerald-50 dark:hover:bg-emerald-900/20">
+<a class="flex flex-col items-center justify-center text-[#00D166] bg-emerald-50 dark:bg-emerald-900/30 rounded-lg px-4 py-2" href="#" style="">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="">home</span>
+<span class="mt-1" style="">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2" href="#" style="">
+<span class="material-symbols-outlined" data-icon="analytics" style="">analytics</span>
+<span class="mt-1" style="">Logs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2" href="#" style="">
+<span class="material-symbols-outlined" data-icon="menu_book" style="">menu_book</span>
+<span class="mt-1" style="">Education</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2" href="#" style="">
+<span class="material-symbols-outlined" data-icon="more_horiz" style="">more_horiz</span>
+<span class="mt-1" style="">More</span>
+</a>
+</nav>
+</body></html>
