@@ -1,0 +1,3 @@
+## 2025-05-14 - Redundant Font Requests in Static HTML
+**Learning:** In projects where code is generated or manually composed without a build step, redundant `<link>` tags for external assets like Google Fonts are common and easily overlooked. Consolidating these and adding resource hints like `preconnect` provides a measurable reduction in HTTP requests and connection latency without risking visual regressions.
+**Action:** Always check the `<head>` of static HTML files for multiple calls to the same domain (e.g., `fonts.googleapis.com`) and merge them. Implement `preconnect` for all critical third-party domains (`fonts.googleapis.com`, `fonts.gstatic.com`, `cdn.tailwindcss.com`) to warm up connections early.
