@@ -1,0 +1,3 @@
+## 2025-05-15 - Surgical Optimizations in ZIP-based Repositories
+**Learning:** In repositories where the source code is provided as a ZIP archive and not tracked by Git, unzipping the entire archive creates a massive "new file" diff. This violates Bolt's preference for surgical, small improvements (< 50 lines) and can be perceived as "massive scaffolding."
+**Action:** Unzip only the files targeted for optimization or perform a targeted cleanup after unzipping, deleting all unmodified files and binary artifacts (like screenshots) before staging the commit. This ensures the PR focus remains strictly on the performance improvement.
