@@ -1,0 +1,3 @@
+## 2024-05-15 - Surgical PRs vs Repository Scaffolding
+**Learning:** In repositories where source code is bundled in a ZIP and untracked by Git, extracting the entire archive and committing multiple files can be perceived as "massive scaffolding" and technical debt. It also risks exceeding the 50-line diff limit and polluting the repo with temporary files or binary artifacts.
+**Action:** Always use selective unzipping (`unzip archive.zip path/to/file`) to target only the files intended for optimization. Ensure all temporary exploration directories, utility scripts, and binary screenshots are deleted before submission to keep the PR focused and clean.
