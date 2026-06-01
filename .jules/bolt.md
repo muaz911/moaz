@@ -1,0 +1,3 @@
+## 2025-05-14 - Tailwind Play CDN vs Static CSS
+**Learning:** The Tailwind Play CDN is a major performance bottleneck in production-like environments, as it requires downloading a large JS payload and executing it at runtime to generate styles. Replacing it with static CSS extracted from a Playwright-rendered page significantly improves FCP (from ~600ms to ~112ms in this case) and reduces main-thread work.
+**Action:** In static HTML environments where a build system is absent, use Playwright to extract the generated Tailwind CSS and save it to a static file. This eliminates runtime JavaScript execution and provides a massive performance boost.
