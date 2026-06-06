@@ -1,0 +1,3 @@
+## 2024-05-15 - Replacing Tailwind Play CDN with Static CSS
+**Learning:** In static HTML environments, the Tailwind Play CDN is a massive bottleneck for First Contentful Paint (FCP) because it requires runtime JS to parse the DOM and inject styles. Replacing it with static CSS extracted via Playwright can reduce FCP by >80%. However, this creates a maintenance trade-off as the static CSS must be manually updated when HTML classes change.
+**Action:** Use Playwright to extract generated styles for critical pages and replace the CDN with static CSS for a massive FCP boost. Clearly document the maintenance trade-off in the PR.
