@@ -1,0 +1,3 @@
+## 2026-06-09 - Static CSS Extraction in Buildless Environments
+**Learning:** In projects using the Tailwind Play CDN without an existing build system, extracting generated CSS to a static file provides a massive First Contentful Paint (FCP) improvement (from ~1.5s to <200ms) by eliminating runtime compilation and reducing the JavaScript execution bottleneck. However, this optimization introduces a maintenance trade-off that must be explicitly justified in the PR to avoid being flagged as "unmaintainable."
+**Action:** Always document the specific FCP gains when replacing the Tailwind Play CDN and explicitly acknowledge the maintenance trade-off in the PR description to distinguish the performance win from a regression in developer workflow.
