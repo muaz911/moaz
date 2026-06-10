@@ -1,0 +1,3 @@
+## 2025-06-10 - Tailwind Play CDN Extraction Mismatches
+**Learning:** When extracting CSS from Tailwind Play CDN, certain configuration keys like `borderRadius.DEFAULT` generate a `.rounded` class in the CSS, but the HTML might use `rounded-DEFAULT`. This causes a visual mismatch if not corrected in the HTML. Additionally, generated HTML often contains empty `style=""` attributes that should be cleaned up.
+**Action:** Always verify that utility classes in the optimized HTML match the generated selectors in the static CSS, and proactively strip empty style attributes to maintain high code quality.
