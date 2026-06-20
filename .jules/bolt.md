@@ -1,0 +1,3 @@
+## 2026-04-29 - [Tailwind Play CDN Optimization in ZIP-based Repos]
+**Learning:** In repositories where source code is bundled in a ZIP and not tracked by Git, unzipping and optimizing a file causes the entire file content to appear as a "new file" in the diff. This can lead reviewers to mistakenly believe a new feature was added rather than an existing one optimized.
+**Action:** Always explicitly state in the PR description that the optimized file was extracted from the existing ZIP archive and that the "new file" diff is a side effect of the repository's structure. Also, include the mandatory maintenance comments to address technical debt concerns.
