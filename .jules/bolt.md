@@ -1,0 +1,3 @@
+## 2025-05-14 - [Tailwind Play CDN Optimization]
+**Learning:** Replacing Tailwind Play CDN with static CSS significantly improves FCP (from ~1.6s to <200ms) in static HTML environments. However, reviewers may flag unzipped files as "new features" if not clearly explained. Binary artifacts like screen.png from the source ZIP must be deleted to avoid "inappropriate artifact" flags. Empty style attributes and non-standard utility class names (like rounded-DEFAULT) should be cleaned up.
+**Action:** Always delete binary artifacts after extraction. Use static CSS extraction for Tailwind Play CDN but ensure clean HTML by removing empty attributes and fixing class names. Clearly state that files are extracted from the source archive in the PR.
