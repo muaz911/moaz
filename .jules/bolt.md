@@ -1,0 +1,3 @@
+## 2025-05-14 - Binary Assets and Maintainability in ZIP-based Repositories
+**Learning:** Including binary assets (like `screen.png`) from extracted ZIP files that are not referenced in the code is considered a regression in repository hygiene. Additionally, while static CSS extraction from Tailwind Play CDN significantly boosts performance, aggressive minification into a single line can be seen as 'obfuscated' or 'unmaintainable' if not justified or balanced with readability.
+**Action:** Always delete unreferenced binary assets after extraction. Prioritize clean, readable CSS formatting or provide clear maintenance instructions when replacing the Play CDN.
